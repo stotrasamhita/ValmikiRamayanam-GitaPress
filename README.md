@@ -10,9 +10,12 @@ consonant-final words apart, ṇatva) have not been applied, and the PDFs have n
   `lipi-drishti`, branch `gitapress-text`, where the method and the PDFs' checksums are recorded.
 - `scripts/cut.py`: turns `source/` into `TeX/`, `kandas.tex` and `REPORT.md`. Its header lists the
   repairs it makes. **It overwrites `TeX/`: once proofreading has begun there, do not run it again.**
-- `REPORT.md`: places the script could not settle; each needs the printed page.
+- `scripts/fixes.tsv`: 49 verses corrected after comparing all of them with the text layer of the PDFs, read in
+  its own order (`lipi-drishti`, branch `gitapress-text`, `gitapress/full/`): 38 where the decoder had put a
+  line in a neighbouring verse, one it had dropped (1-1-100), ten with a wrong or undecoded letter.
+- `REPORT.md`: what is still open, and the 23 half verses that the PDFs do number on their own.
 - `TeX/N-Kanda/…-sarga-NNN.tex`: 645 sargas, and three the print marks प्रक्षिप्तः
-  (`…-prakshipta-N`: one after Araṇya 56, two after Uttara 59). 23,699 verses.
+  (`…-prakshipta-N`: one after Araṇya 56, two after Uttara 59). 23,700 verses.
 
 Each verse ends with a comment `%kanda-sarga-verse`. Titles of sargas are not in the source.
 

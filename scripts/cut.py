@@ -10,6 +10,9 @@ The words are not changed. What is done:
   * a word broken over a line ("प्रकाशा- नर्चिष्मतः") is rejoined;
   * a vowel sign decoded twice (पितृृणां) is written once;
   * an anusvara decoded before its vowel sign (द्रष्टंु) is put after it (द्रष्टुं).
+  * the verses in scripts/fixes.tsv are replaced: lines the decoder gave to a neighbouring verse, one verse
+    it dropped, and a few letters. They were found by comparing every verse with the PDFs' own text order
+    (lipi-drishti, gitapress/full/).
 Verses keep the print's number; one that is missing or repeated gets the next number, and the comment says so.
 Everything odd is listed in REPORT.md. TeX/ is overwritten: once proofreading starts in TeX/, do not re-run.
 """
@@ -79,7 +82,15 @@ def repair(S, log):
         if None not in ns and len(set(ns)) == len(ns) and ns != sorted(ns): s['v'].sort(key=lambda x: x[0]); log['sorted'] += 1
 
 
+def fixes():
+    out = {}
+    for l in open(ROOT / 'scripts/fixes.tsv', encoding='utf8'):
+        if not l.startswith('#'): i, _, _, t = l.rstrip('\n').split('\t'); out[i] = t.replace(' | ', '। ')
+    return out
+
+
 def main():
+    FIX = fixes(); used = set(); half = []
     rep, log, kt = [], collections.Counter(), []
     for k, (d, p, name) in enumerate(KANDAS, 1):
         S = parse(glob.glob(str(ROOT / f'source/{k}-*.txt'))[0]); repair(S, log)
@@ -90,14 +101,19 @@ def main():
             else: n += 1; pk = 0; tag, fid = f'{n:03d}', f'{k}-{n}'
             t = [f"\\sect{{{s['head']}}}\n"]
             i = 0
+            extra = [[int(x.rsplit('-', 1)[1]), ''] for x in FIX if x.rsplit('-', 1)[0] == fid and int(x.rsplit('-', 1)[1]) > len(s['v'])
+                     and int(x.rsplit('-', 1)[1]) not in [y[0] for y in s['v']]]
+            s['v'] += extra
             for num, txt in s['v']:
                 prev, i = i, num if num and num > i else i + 1
+                if f'{fid}-{i}' in FIX: txt = FIX[f'{fid}-{i}']; used.add(f'{fid}-{i}')
                 if i > prev + 1: rep.append(f'- {fid}: no verse numbered ' + ', '.join(map(str, range(prev + 1, i))))
                 txt = re.sub(r'- (?=[ऀ-ॿ])', '', txt)
                 parts = [x.strip() for x in re.split(r'[।॥]', txt) if x.strip()]
                 note = '' if num == i else f' (print: {num})'
                 if note: rep.append(f'- {fid}-{i}: the number is {num or "undecoded"} in the text')
-                if len(parts) not in (2, 3): rep.append(f'- {fid}-{i}: {len(parts)} line(s): {txt[:70]}')
+                if len(parts) == 1: half.append(f'{fid}-{i}')
+                elif len(parts) > 3: rep.append(f'- {fid}-{i}: {len(parts)} line(s): {txt[:70]}')
                 bad = re.search(r'[ािीुूृेैोौ]{2}|्[ािीुूृेैोौंः]|[^ऀ-ॿ \u200c\u200d*।॥-]', ' '.join(parts))
                 if bad: rep.append(f'- {fid}-{i}: odd character sequence `{bad[0]}`: {txt[:90]}')
                 while parts:
@@ -110,9 +126,10 @@ def main():
             (out / f'{p}-sarga-{tag}.tex').write_text('\n'.join(t), encoding='utf8'); files.append(f'{k}-{d}/{p}-sarga-{tag}')
         kt.append(f'\\chapt{{{name}}}\n' + '\n'.join(f'\\input{{TeX/{f}}}' for f in files) + '\n')
         print(k, d, 'sargas', n, 'files', len(files), 'verses', nv)
+    assert used == set(FIX), set(FIX) - used
     (ROOT / 'kandas.tex').write_text('\n'.join(kt), encoding='utf8')
     (ROOT / 'REPORT.md').write_text(f"# What scripts/cut.py could not settle\n\nMoved back to their own sarga: {log['moved']} closing verses. "
-        f"Sargas put back in number order: {log['sorted']}.\nEach line below needs the printed page.\n\n" + '\n'.join(rep) + '\n', encoding='utf8')
+        f"Sargas put back in number order: {log['sorted']}.\nVerses replaced from scripts/fixes.tsv: {len(FIX)}.\nEach line below needs the printed page.\n\n" + '\n'.join(rep) + '\n\n## Half verses\n\nThe PDFs number these as single lines: ' + ', '.join(half) + '.\n', encoding='utf8')
     print(dict(log), 'report lines', len(rep))
 
 
