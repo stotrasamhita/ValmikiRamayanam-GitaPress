@@ -13,10 +13,10 @@ The words are not changed. What is done:
   * the verses in scripts/fixes.tsv are replaced: lines the decoder gave to a neighbouring verse, one verse
     it dropped, and a few letters. They were found by comparing every verse with the PDFs' own text order
     (lipi-drishti, gitapress/full/).
-  * a verse of two halves with 20 syllables or more in each is set as four pādas (fourlineindentedshloka). The
+  * a verse of two or three halves with 20 syllables or more in each is set as four pādas (fourlineindentedshloka). The
     pādas are the print's own lines (kept here as ' / '). Where the print runs a word over the break, or the
     source does not divide the line, scripts/padas.tsv says how the half is set: sandhi is kept, and its consonant
-    ends the pāda with a hyphen (चमू- र्निरीक्ष° -> चमूर्- / निरीक्ष°); a compound keeps its hyphen too. Verses of six pādas stay as three lines.
+    ends the pāda with a hyphen (चमू- र्निरीक्ष° -> चमूर्- / निरीक्ष°); a compound keeps its hyphen too. Three such halves make six pādas (sixlineindentedshloka).
 Verses keep the print's number; one that is missing or repeated gets the next number, and the comment says so.
 Everything odd is listed in REPORT.md. TeX/ is overwritten: once proofreading starts in TeX/, do not re-run.
 """
@@ -28,7 +28,7 @@ KANDAS = [('BalaKanda', 'bala-kanda', 'बाल-काण्डः'), ('Ayodhya
           ('AranyaKanda', 'aranya-kanda', 'अरण्य-काण्डः'), ('KishkindhaKanda', 'kishkindha-kanda', 'किष्किन्धा-काण्डः'),
           ('SundaraKanda', 'sundara-kanda', 'सुन्दर-काण्डः'), ('YuddhaKanda', 'yuddha-kanda', 'युद्ध-काण्डः'),
           ('UttaraKanda', 'uttara-kanda', 'उत्तर-काण्डः')]
-MACRO = {1: 'onelineshloka', 2: 'twolineshloka', 3: 'threelineshloka', 4: 'fourlineindentedshloka'}
+MACRO = {1: 'onelineshloka', 2: 'twolineshloka', 3: 'threelineshloka', 4: 'fourlineindentedshloka', 6: 'sixlineindentedshloka'}
 END = re.compile(r'॥+ ?([०-९]+) ?॥*|([०-९]+) ?॥+|॥⟨\w+⟩॥')     # ॥५॥, ॥५, ५॥, an undecoded number
 
 
@@ -98,11 +98,11 @@ def syllables(s):
 
 
 def padas(vid, txt, P, done):
-    """The four pādas of a long-metre verse, or None."""
+    """The four (or six) pādas of a long-metre verse, or None."""
     h = [x.strip(' /') for x in re.split('[।॥]', txt) if x.strip(' /')]
-    if len(h) != 2 or min(map(syllables, h)) < 20: return None
+    if len(h) not in (2, 3) or min(map(syllables, h)) < 20: return None
     out = []
-    for q, x in zip('ab', h):
+    for q, x in zip('abc', h):
         if vid + q in P:
             pr, st = P[vid + q]; assert pr == x, (vid + q, pr, x); done.add(vid + q); x = st
         p = [y.strip() for y in x.split(' / ')]; assert len(p) == 2, (vid + q, x)
@@ -140,7 +140,7 @@ def main():
                 bad = re.search(r'[ािीुूृेैोौ]{2}|्[ािीुूृेैोौंः]|[^ऀ-ॿ \u200c\u200d*।॥-]', ' '.join(parts))
                 if bad: rep.append(f'- {fid}-{i}: odd character sequence `{bad[0]}`: {txt[:90]}')
                 while parts:
-                    c = parts[:4] if pd else parts[:3] if len(parts) in (1, 2, 3) else parts[:2]; parts = parts[len(c):]
+                    c = parts if pd else parts[:3] if len(parts) in (1, 2, 3) else parts[:2]; parts = parts[len(c):]
                     t.append(f'\\{MACRO[len(c)]}\n' + '\n'.join(f'{{{x}}}' for x in c) + (f' %{fid}-{i}{note}\n' if not parts else '\n'))
             nv += len(s['v'])
             if s['left']: rep.append(f"- {fid}: text left over at the end: {s['left'][:90]}"); t.append('% left over: ' + s['left'] + '\n')

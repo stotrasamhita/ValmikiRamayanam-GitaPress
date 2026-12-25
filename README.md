@@ -13,8 +13,8 @@ consonant-final words apart, ṇatva) have not been applied, and the PDFs have n
 - `scripts/fixes.tsv`: 49 verses corrected after comparing all of them with the text layer of the PDFs, read in
   its own order (`lipi-drishti`, branch `gitapress-text`, `gitapress/full/`): 38 where the decoder had put a
   line in a neighbouring verse, one it had dropped (1-1-100), ten with a wrong or undecoded letter.
-- `scripts/padas.tsv`: how the long-metre verses are parted into four pādas where the print's line break is not
-  simply a space (351 half verses: the print, and what is set). The other breaks are the print's own.
+- `scripts/padas.tsv`: how the long-metre verses are parted into four (or six) pādas where the print's line break is not
+  simply a space (354 half verses: the print, and what is set). The other breaks are the print's own.
 - `REPORT.md`: what is still open, and the 23 half verses that the PDFs do number on their own.
 - `TeX/N-Kanda/…-sarga-NNN.tex`: 645 sargas, and three the print marks प्रक्षिप्तः
   (`…-prakshipta-N`: one after Araṇya 56, two after Uttara 59). 23,700 verses.
