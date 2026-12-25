@@ -24,7 +24,7 @@ KANDAS = [('BalaKanda', 'bala-kanda', 'बाल-काण्डः'), ('Ayodhya
           ('AranyaKanda', 'aranya-kanda', 'अरण्य-काण्डः'), ('KishkindhaKanda', 'kishkindha-kanda', 'किष्किन्धा-काण्डः'),
           ('SundaraKanda', 'sundara-kanda', 'सुन्दर-काण्डः'), ('YuddhaKanda', 'yuddha-kanda', 'युद्ध-काण्डः'),
           ('UttaraKanda', 'uttara-kanda', 'उत्तर-काण्डः')]
-MACRO = {1: 'onelineshloka', 2: 'twolineshloka', 3: 'threelineshloka'}
+MACRO = {1: 'onelineshloka', 2: 'twolineshloka', 3: 'threelineshloka', 4: 'fourlineindentedshloka'}
 END = re.compile(r'॥+ ?([०-९]+) ?॥*|([०-९]+) ?॥+|॥⟨\w+⟩॥')     # ॥५॥, ॥५, ५॥, an undecoded number
 
 
@@ -85,7 +85,7 @@ def repair(S, log):
 def fixes():
     out = {}
     for l in open(ROOT / 'scripts/fixes.tsv', encoding='utf8'):
-        if not l.startswith('#'): i, _, _, t = l.rstrip('\n').split('\t'); out[i] = t.replace(' | ', '। ')
+        if not l.startswith('#'): i, _, _, t = l.rstrip('\n').split('\t'); out[i] = t.replace(' | ', '। ')  # ' / ' parts the pādas of a four-line verse
     return out
 
 
@@ -109,15 +109,16 @@ def main():
                 if f'{fid}-{i}' in FIX: txt = FIX[f'{fid}-{i}']; used.add(f'{fid}-{i}')
                 if i > prev + 1: rep.append(f'- {fid}: no verse numbered ' + ', '.join(map(str, range(prev + 1, i))))
                 txt = re.sub(r'- (?=[ऀ-ॿ])', '', txt)
-                parts = [x.strip() for x in re.split(r'[।॥]', txt) if x.strip()]
+                parts = [x.strip() for x in re.split(r'[।॥/]', txt) if x.strip()]
+                four = '/' in txt
                 note = '' if num == i else f' (print: {num})'
                 if note: rep.append(f'- {fid}-{i}: the number is {num or "undecoded"} in the text')
                 if len(parts) == 1: half.append(f'{fid}-{i}')
-                elif len(parts) > 3: rep.append(f'- {fid}-{i}: {len(parts)} line(s): {txt[:70]}')
+                elif len(parts) > 3 and not four: rep.append(f'- {fid}-{i}: {len(parts)} line(s): {txt[:70]}')
                 bad = re.search(r'[ािीुूृेैोौ]{2}|्[ािीुूृेैोौंः]|[^ऀ-ॿ \u200c\u200d*।॥-]', ' '.join(parts))
                 if bad: rep.append(f'- {fid}-{i}: odd character sequence `{bad[0]}`: {txt[:90]}')
                 while parts:
-                    c = parts[:3] if len(parts) in (1, 2, 3) else parts[:2]; parts = parts[len(c):]
+                    c = parts[:4] if four else parts[:3] if len(parts) in (1, 2, 3) else parts[:2]; parts = parts[len(c):]
                     t.append(f'\\{MACRO[len(c)]}\n' + '\n'.join(f'{{{x}}}' for x in c) + (f' %{fid}-{i}{note}\n' if not parts else '\n'))
             nv += len(s['v'])
             if s['left']: rep.append(f"- {fid}: text left over at the end: {s['left'][:90]}"); t.append('% left over: ' + s['left'] + '\n')
