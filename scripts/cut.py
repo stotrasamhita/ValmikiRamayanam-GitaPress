@@ -17,6 +17,7 @@ The words are not changed. What is done:
     pādas are the print's own lines (kept here as ' / '). Where the print runs a word over the break, or the
     source does not divide the line, scripts/padas.tsv says how the half is set: sandhi is kept, and its consonant
     ends the pāda with a hyphen (चमू- र्निरीक्ष° -> चमूर्- / निरीक्ष°); a compound keeps its hyphen too. Three such halves make six pādas (sixlineindentedshloka).
+  * scripts/added.tsv: verses that are not in the print's numbered text, put in with a comment saying why.
 Verses keep the print's number; one that is missing or repeated gets the next number, and the comment says so.
 Everything odd is listed in REPORT.md. TeX/ is overwritten: once proofreading starts in TeX/, do not re-run.
 """
@@ -112,6 +113,10 @@ def padas(vid, txt, P, done):
 
 def main():
     FIX = fixes(); used = set(); half = []; done = set(); four = 0
+    ADD = collections.defaultdict(list)
+    for l in open(ROOT / 'scripts/added.tsv', encoding='utf8'):
+        if l[0] != '#': a, *r = l.rstrip('\n').split('\t'); ADD[a].append(r)
+    left = set(ADD)
     P = {l.split('\t')[0]: l.rstrip('\n').split('\t')[2:4] for l in open(ROOT / 'scripts/padas.tsv', encoding='utf8') if l[0] != '#'}
     rep, log, kt = [], collections.Counter(), []
     for k, (d, p, name) in enumerate(KANDAS, 1):
@@ -129,11 +134,11 @@ def main():
             for num, txt in s['v']:
                 prev, i = i, num if num and num > i else i + 1
                 if f'{fid}-{i}' in FIX: txt = FIX[f'{fid}-{i}']; used.add(f'{fid}-{i}')
-                if i > prev + 1: rep.append(f'- {fid}: no verse numbered ' + ', '.join(map(str, range(prev + 1, i))))
+                if i > prev + 1 and not any(r[0] == f'{fid}-{prev + 1}' for r in ADD[f'{fid}-{prev}']): rep.append(f'- {fid}: no verse numbered ' + ', '.join(map(str, range(prev + 1, i))))
                 pd = padas(f'{fid}-{i}', txt, P, done); four += bool(pd)
                 txt = re.sub(r'- (?=[ऀ-ॿ])', '', txt.replace(' / ', ' '))
                 parts = pd or [x.strip() for x in re.split(r'[।॥]', txt) if x.strip()]
-                note = '' if num == i else f' (print: {num})'
+                note = '' if num == i else f' (print: {num or 'Latin 4' if f'{fid}-{i}' == '6-38-4' else num})'
                 if note: rep.append(f'- {fid}-{i}: the number is {num or "undecoded"} in the text')
                 if len(parts) == 1: half.append(f'{fid}-{i}')
                 elif len(parts) > 3 and not pd: rep.append(f'- {fid}-{i}: {len(parts)} line(s): {txt[:70]}')
@@ -142,7 +147,12 @@ def main():
                 while parts:
                     c = parts if pd else parts[:3] if len(parts) in (1, 2, 3) else parts[:2]; parts = parts[len(c):]
                     t.append(f'\\{MACRO[len(c)]}\n' + '\n'.join(f'{{{x}}}' for x in c) + (f' %{fid}-{i}{note}\n' if not parts else '\n'))
-            nv += len(s['v'])
+                why = None
+                for num2, pg, w, x in ADD[f'{fid}-{i}']:
+                    left.discard(f'{fid}-{i}'); c = x.split(' | ')
+                    if w != why: t.append(f'% added (PDF p. {pg}): {w}'); why = w
+                    t.append(f"\\{MACRO[len(c)]}{'*' if num2 == '-' else ''}\n" + '\n'.join(f'{{{y}}}' for y in c) + ('' if num2 == '-' else f' %{num2}') + '\n')
+            nv += len(s['v']) + sum(r[0] != '-' for x in s['v'] for r in ADD[f'{fid}-{x[0]}'])
             if s['left']: rep.append(f"- {fid}: text left over at the end: {s['left'][:90]}"); t.append('% left over: ' + s['left'] + '\n')
             if s['col']: t.append(re.sub(r'- (?=[ऀ-ॿ])', '', s['col']) + '\n')
             if '॥' not in s['col']: rep.append(f"- {fid}: colophon missing or cut short: {s['col']}")
@@ -150,6 +160,7 @@ def main():
         kt.append(f'\\chapt{{{name}}}\n' + '\n'.join(f'\\input{{TeX/{f}}}' for f in files) + '\n')
         print(k, d, 'sargas', n, 'files', len(files), 'verses', nv)
     assert used == set(FIX), set(FIX) - used
+    assert not left, left
     assert done == set(P), set(P) - done
     (ROOT / 'kandas.tex').write_text('\n'.join(kt), encoding='utf8')
     (ROOT / 'REPORT.md').write_text(f"# What scripts/cut.py could not settle\n\nMoved back to their own sarga: {log['moved']} closing verses. "
