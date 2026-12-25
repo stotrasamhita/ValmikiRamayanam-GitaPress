@@ -15,8 +15,8 @@ The words are not changed. What is done:
     (lipi-drishti, gitapress/full/).
   * a verse of two halves with 20 syllables or more in each is set as four pādas (fourlineindentedshloka). The
     pādas are the print's own lines (kept here as ' / '). Where the print runs a word over the break, or the
-    source does not divide the line, scripts/padas.tsv says how the half is set: sandhi is undone at the break
-    (चमू- र्निरीक्ष° -> चमूः / निरीक्ष°), a compound keeps its hyphen. Verses of six pādas stay as three lines.
+    source does not divide the line, scripts/padas.tsv says how the half is set: sandhi is kept, and its consonant
+    ends the pāda with a hyphen (चमू- र्निरीक्ष° -> चमूर्- / निरीक्ष°); a compound keeps its hyphen too. Verses of six pādas stay as three lines.
 Verses keep the print's number; one that is missing or repeated gets the next number, and the comment says so.
 Everything odd is listed in REPORT.md. TeX/ is overwritten: once proofreading starts in TeX/, do not re-run.
 """
