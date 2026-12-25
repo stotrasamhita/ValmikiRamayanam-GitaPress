@@ -13,6 +13,10 @@ The words are not changed. What is done:
   * the verses in scripts/fixes.tsv are replaced: lines the decoder gave to a neighbouring verse, one verse
     it dropped, and a few letters. They were found by comparing every verse with the PDFs' own text order
     (lipi-drishti, gitapress/full/).
+  * a verse of two halves with 20 syllables or more in each is set as four pādas (fourlineindentedshloka). The
+    pādas are the print's own lines (kept here as ' / '). Where the print runs a word over the break, or the
+    source does not divide the line, scripts/padas.tsv says how the half is set: sandhi is undone at the break
+    (चमू- र्निरीक्ष° -> चमूः / निरीक्ष°), a compound keeps its hyphen. Verses of six pādas stay as three lines.
 Verses keep the print's number; one that is missing or repeated gets the next number, and the comment says so.
 Everything odd is listed in REPORT.md. TeX/ is overwritten: once proofreading starts in TeX/, do not re-run.
 """
@@ -42,14 +46,14 @@ def parse(path):
         l = lines[i]; i += 1
         if not l: continue
         if re.search(r'सर्गः ?[०-९]?$', l) and len(l) < 60 and '॥' not in l and not l.startswith('इत'):
-            if buf and cur: cur['left'] = ' '.join(buf)
+            if buf and cur: cur['left'] = ' / '.join(buf)
             cur = dict(head=l, v=[], col='', left=''); out.append(cur); buf = []; continue
         if cur is None: continue
         if l.startswith('इत्यार्षे'):                      # colophon, one line or two or three
             col = l
             while '॥' not in col and i < len(lines) and '॥' in lines[i] and 'सर्ग' in lines[i]: col += ' ' + lines[i]; i += 1
             cur['col'] = col
-            if buf: cur['left'] = ' '.join(buf); buf = []
+            if buf: cur['left'] = ' / '.join(buf); buf = []
             continue
         if re.match(r'सर्गः? ?॥', l):                      # its last line, read inside the next sarga
             for s in reversed(out):
@@ -60,7 +64,7 @@ def parse(path):
         for m in END.finditer(l):
             buf.append(l[pos:m.start()]); pos = m.end()
             n = m[1] or m[2]
-            cur['v'].append([int(n.translate(D)) if n else None, ' '.join(b.strip() for b in buf if b.strip())]); buf = []
+            cur['v'].append([int(n.translate(D)) if n else None, ' / '.join(b.strip() for b in buf if b.strip())]); buf = []
         if l[pos:].strip(' ॥'): buf.append(l[pos:])
     return out
 
@@ -75,7 +79,7 @@ def repair(S, log):
             if x[0] == N + 1 and N + 1 > exp and exp in later and k < 12: mv.append(x); N += 1; continue
             keep.append(x); exp += x[0] == exp
         if mv:
-            if a['left']: mv[0 if '।' not in mv[0][1] else -1][1] = a['left'] + ' ' + mv[0 if '।' not in mv[0][1] else -1][1]; a['left'] = ''
+            if a['left']: mv[0 if '।' not in mv[0][1] else -1][1] = a['left'] + ' / ' + mv[0 if '।' not in mv[0][1] else -1][1]; a['left'] = ''
             a['v'] += mv; c['v'] = keep; log['moved'] += len(mv)
     for s in S:
         ns = [n for n, _ in s['v']]
@@ -89,8 +93,26 @@ def fixes():
     return out
 
 
+def syllables(s):
+    return len(re.findall(r'[अ-औॠॡ]|[क-हळ](?!्)', s))
+
+
+def padas(vid, txt, P, done):
+    """The four pādas of a long-metre verse, or None."""
+    h = [x.strip(' /') for x in re.split('[।॥]', txt) if x.strip(' /')]
+    if len(h) != 2 or min(map(syllables, h)) < 20: return None
+    out = []
+    for q, x in zip('ab', h):
+        if vid + q in P:
+            pr, st = P[vid + q]; assert pr == x, (vid + q, pr, x); done.add(vid + q); x = st
+        p = [y.strip() for y in x.split(' / ')]; assert len(p) == 2, (vid + q, x)
+        out += p
+    return out
+
+
 def main():
-    FIX = fixes(); used = set(); half = []
+    FIX = fixes(); used = set(); half = []; done = set(); four = 0
+    P = {l.split('\t')[0]: l.rstrip('\n').split('\t')[2:4] for l in open(ROOT / 'scripts/padas.tsv', encoding='utf8') if l[0] != '#'}
     rep, log, kt = [], collections.Counter(), []
     for k, (d, p, name) in enumerate(KANDAS, 1):
         S = parse(glob.glob(str(ROOT / f'source/{k}-*.txt'))[0]); repair(S, log)
@@ -108,17 +130,17 @@ def main():
                 prev, i = i, num if num and num > i else i + 1
                 if f'{fid}-{i}' in FIX: txt = FIX[f'{fid}-{i}']; used.add(f'{fid}-{i}')
                 if i > prev + 1: rep.append(f'- {fid}: no verse numbered ' + ', '.join(map(str, range(prev + 1, i))))
-                txt = re.sub(r'- (?=[ऀ-ॿ])', '', txt)
-                parts = [x.strip() for x in re.split(r'[।॥/]', txt) if x.strip()]
-                four = '/' in txt
+                pd = padas(f'{fid}-{i}', txt, P, done); four += bool(pd)
+                txt = re.sub(r'- (?=[ऀ-ॿ])', '', txt.replace(' / ', ' '))
+                parts = pd or [x.strip() for x in re.split(r'[।॥]', txt) if x.strip()]
                 note = '' if num == i else f' (print: {num})'
                 if note: rep.append(f'- {fid}-{i}: the number is {num or "undecoded"} in the text')
                 if len(parts) == 1: half.append(f'{fid}-{i}')
-                elif len(parts) > 3 and not four: rep.append(f'- {fid}-{i}: {len(parts)} line(s): {txt[:70]}')
+                elif len(parts) > 3 and not pd: rep.append(f'- {fid}-{i}: {len(parts)} line(s): {txt[:70]}')
                 bad = re.search(r'[ािीुूृेैोौ]{2}|्[ािीुूृेैोौंः]|[^ऀ-ॿ \u200c\u200d*।॥-]', ' '.join(parts))
                 if bad: rep.append(f'- {fid}-{i}: odd character sequence `{bad[0]}`: {txt[:90]}')
                 while parts:
-                    c = parts[:4] if four else parts[:3] if len(parts) in (1, 2, 3) else parts[:2]; parts = parts[len(c):]
+                    c = parts[:4] if pd else parts[:3] if len(parts) in (1, 2, 3) else parts[:2]; parts = parts[len(c):]
                     t.append(f'\\{MACRO[len(c)]}\n' + '\n'.join(f'{{{x}}}' for x in c) + (f' %{fid}-{i}{note}\n' if not parts else '\n'))
             nv += len(s['v'])
             if s['left']: rep.append(f"- {fid}: text left over at the end: {s['left'][:90]}"); t.append('% left over: ' + s['left'] + '\n')
@@ -128,10 +150,11 @@ def main():
         kt.append(f'\\chapt{{{name}}}\n' + '\n'.join(f'\\input{{TeX/{f}}}' for f in files) + '\n')
         print(k, d, 'sargas', n, 'files', len(files), 'verses', nv)
     assert used == set(FIX), set(FIX) - used
+    assert done == set(P), set(P) - done
     (ROOT / 'kandas.tex').write_text('\n'.join(kt), encoding='utf8')
     (ROOT / 'REPORT.md').write_text(f"# What scripts/cut.py could not settle\n\nMoved back to their own sarga: {log['moved']} closing verses. "
         f"Sargas put back in number order: {log['sorted']}.\nVerses replaced from scripts/fixes.tsv: {len(FIX)}.\nEach line below needs the printed page.\n\n" + '\n'.join(rep) + '\n\n## Half verses\n\nThe PDFs number these as single lines: ' + ', '.join(half) + '.\n', encoding='utf8')
-    print(dict(log), 'report lines', len(rep))
+    print('four pādas', four, dict(log), 'report lines', len(rep))
 
 
 main()
