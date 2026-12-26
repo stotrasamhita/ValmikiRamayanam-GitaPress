@@ -1,0 +1,13 @@
+% !TeX program = XeLaTeX
+% Ornate Kindle Scribe edition. Design: ../itihaasa-styles/itihaasa.sty  Build: bash ../itihaasa-styles/build.sh
+\documentclass[oneside,12pt]{book}
+\usepackage{../itihaasa-styles/itihaasa}
+
+\begin{document}\bodysize
+\opener{श्रीमद्वाल्मीकीये आदिकाव्ये}{श्रीमद्रामायणम्}{गीताप्रेस्-पाठः}
+\storycontents
+\renewcommand{\Book}{श्रीमद्रामायणे}
+\let\chapt\kanda
+\let\plaininput\input \renewcommand{\input}[1]{\inputbook{#1}}   % kandas.tex lists the sargas
+\plaininput{kandas}
+\end{document}
