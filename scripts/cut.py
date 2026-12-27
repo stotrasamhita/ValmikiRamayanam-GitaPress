@@ -8,8 +8,6 @@ The words are not changed. What is done:
     are printed full width), go back to their own sarga, by verse number;
   * verses are put in number order inside a sarga; a half-verse parted from its number is rejoined;
   * a word broken over a line ("प्रकाशा- नर्चिष्मतः") is rejoined;
-  * a vowel sign decoded twice (पितृृणां) is written once;
-  * an anusvara decoded before its vowel sign (द्रष्टंु) is put after it (द्रष्टुं).
   * the verses in scripts/fixes.tsv are replaced: lines the decoder gave to a neighbouring verse, one verse
     it dropped, and a few letters. They were found by comparing every verse with the PDFs' own text order
     (lipi-drishti, gitapress/full/).
@@ -30,13 +28,11 @@ KANDAS = [('BalaKanda', 'bala-kanda', 'बाल-काण्डः'), ('Ayodhya
           ('SundaraKanda', 'sundara-kanda', 'सुन्दर-काण्डः'), ('YuddhaKanda', 'yuddha-kanda', 'युद्ध-काण्डः'),
           ('UttaraKanda', 'uttara-kanda', 'उत्तर-काण्डः')]
 MACRO = {1: 'onelineshloka', 2: 'twolineshloka', 3: 'threelineshloka', 4: 'fourlineindentedshloka', 6: 'sixlineindentedshloka'}
-END = re.compile(r'॥+ ?([०-९]+) ?॥*|([०-९]+) ?॥+|॥⟨\w+⟩॥')     # ॥५॥, ॥५, ५॥, an undecoded number
+END = re.compile(r'॥+ ?([०-९0-9]+) ?॥*|([०-९]+) ?॥+')     # ॥५॥, ॥५, ५॥, and one ॥4॥ in Latin type (6-38-4)
 
 
 def clean(l):
-    l = re.sub(r'\s+', ' ', l).strip()
-    l = re.sub(r'([ािीुूृेैोौंः])\1+', r'\1', l)
-    return re.sub(r'ं([ािीुूृेैोौ])', r'\1ं', l)
+    return re.sub(r'\s+', ' ', l).strip()
 
 
 def parse(path):
@@ -138,7 +134,7 @@ def main():
                 pd = padas(f'{fid}-{i}', txt, P, done); four += bool(pd)
                 txt = re.sub(r'- (?=[ऀ-ॿ])', '', txt.replace(' / ', ' '))
                 parts = pd or [x.strip() for x in re.split(r'[।॥]', txt) if x.strip()]
-                note = '' if num == i else f' (print: {num or 'Latin 4' if f'{fid}-{i}' == '6-38-4' else num})'
+                note = '' if num == i else f' (print: {num})'
                 if note: rep.append(f'- {fid}-{i}: the number is {num or "undecoded"} in the text')
                 if len(parts) == 1: half.append(f'{fid}-{i}')
                 elif len(parts) > 3 and not pd: rep.append(f'- {fid}-{i}: {len(parts)} line(s): {txt[:70]}')

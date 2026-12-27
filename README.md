@@ -13,6 +13,8 @@ consonant-final words apart, ṇatva) have not been applied, and the PDFs have n
 - `scripts/fixes.tsv`: 49 verses corrected after comparing all of them with the text layer of the PDFs, read in
   its own order (`lipi-drishti`, branch `gitapress-text`, `gitapress/full/`): 38 where the decoder had put a
   line in a neighbouring verse, one it had dropped (1-1-100), ten with a wrong or undecoded letter.
+- `source/` and `TeX/` were made again on 2026-12-27 with the corrected decoder (`lipi-drishti`,
+  `helper-scripts/`): the anusvāra of महर्षिं, long ॄ, vowel signs in order, spaces the print makes by moving the pen.
 - `scripts/added.tsv`: 5-1-154, of which the print has only the English, and the verses the print gives in a
   footnote after 6-67-142 (set without numbers).
 - `scripts/padas.tsv`: how the long-metre verses are parted into four (or six) pādas where the print's line break is not
