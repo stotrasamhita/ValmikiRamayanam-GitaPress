@@ -5,7 +5,6 @@ Verses replaced from scripts/fixes.tsv: 49.
 Each line below needs the printed page.
 
 - 6-17-64: the number is 63 in the text
-- 6-38-4: the number is undecoded in the text
 - 6-61-26: the number is 25 in the text
 - 7-20-23: the number is 22 in the text
 
