@@ -4,9 +4,9 @@ The Vālmīki Rāmāyaṇa as printed by the Gita Press, Gorakhpur (seven kāṇ
 TeX file per sarga. It is kept apart from the older `ValmikiRamayanam` (renamed `ValmikiRamayanam-WikiSource`),
 whose readings and verse divisions differ.
 
-**State: one proofreading round applied (VR1, 2026-12-28).** The text follows the print except for 101 corrected
-misprints, listed in `proofreading/decisions-VR1.tsv`; the round looked only at differences of one or two letters. The house
-conventions (avagraha, consonant-final words apart, ṇatva) have not been applied, and the PDFs have not been built from it yet.
+**State: two proofreading rounds applied (VR1 and VR2, 2026-12-28).** The text follows the print except for the misprints
+corrected in them, listed in `proofreading/decisions-VR1.tsv` and `decisions-VR2.tsv`. The house conventions (avagraha,
+consonant-final words apart, ṇatva) have not been applied, and the PDFs have not been built from it yet.
 
 - `source/`: the text decoded from the PDFs' own font encoding (not OCR), copied unchanged from
   `lipi-drishti`, branch `gitapress-text`, where the method and the PDFs' checksums are recorded.

@@ -18,3 +18,15 @@ Tokunaga's text of the critical edition as a third witness. Only differences of 
 
 Not in this round: differences of three letters or more, half verses with no counterpart, and 2-48 to 2-88 of
 `ValmikiRamayanam` (1,872 of its 2,816 half verses differ there: words split apart, sandhi undone, ITRANS slips).
+
+# Proofreading round VR2 (2026-12-28)
+
+VR1 could not see a misprint that `ValmikiRamayanam` shares, nor a half verse it had nothing to set against. This round
+used the metre of every line, the proofreader's own word and metre checks against the gold texts, the lines where both
+texts agree but Tokunaga's critical text differs, the half verses VR1 left out, and the sarga headings and colophons.
+The lines the checks flagged were read, not every verse: a misprint that makes another real word can remain.
+
+- `decisions-VR2.tsv`: the 64 corrections Karthik approved: 41 misprints in verses, 9 in headings and colophons, 14
+  of spacing only. The misprints were looked at on the page and are printed that way.
+- Looked at and left as printed: 1-28-7 सार्चिमाली (or सार्चिर्माली), 7-2-26 श्रम्यमाणेन्द्रियस्य (भ्राम्यमाण-),
+  7-4-12 भुक्षिताभुक्षितैः (भुङ्क्षित-), 7-7-50 महाभ्रः (महाभ्राः), 7-95-17 निश्चयम् (a syllable short; निश्चयं वै).
