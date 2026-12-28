@@ -25,7 +25,10 @@ conventions (avagraha, consonant-final words apart, ṇatva) have not been appli
 - `TeX/N-Kanda/…-sarga-NNN.tex`: 645 sargas, and three the print marks प्रक्षिप्तः
   (`…-prakshipta-N`: one after Araṇya 56, two after Uttara 59). 23,701 verses.
 
-Each verse ends with a comment `%kanda-sarga-verse`. Titles of sargas are not in the source.
+Each verse ends with a comment `%kanda-sarga-verse`. The Gita Press print has no
+titles of sargas. Those in the headings are borrowed from the older `ValmikiRamayanam-WikiSource`, matched by the content of
+each sarga since the numbers differ in 2-101 to 2-104 and from 6-88 on; `proofreading/sarga-titles.tsv` lists each title, its
+number there, the 14 spellings corrected, and one title still in question (1-8). The colophons are as printed.
 
 ## Against ValmikiRamayanam (2026-12-23)
 
