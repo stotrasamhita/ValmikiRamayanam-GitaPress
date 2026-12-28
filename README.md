@@ -1,15 +1,17 @@
 # ValmikiRamayanam-GitaPress
 
 The Vālmīki Rāmāyaṇa as printed by the Gita Press, Gorakhpur (seven kāṇḍas, Sanskrit text only), one
-TeX file per sarga. It is kept apart from `ValmikiRamayanam`, whose readings and verse divisions differ.
+TeX file per sarga. It is kept apart from the older `ValmikiRamayanam` (renamed `ValmikiRamayanam-WikiSource`),
+whose readings and verse divisions differ.
 
-**State: first import, not proofread.** The text follows the print. The house conventions (avagraha,
-consonant-final words apart, ṇatva) have not been applied, and the PDFs have not been built from it yet.
+**State: one proofreading round applied (VR1, 2026-12-28).** The text follows the print except for 101 corrected
+misprints, listed in `proofreading/decisions-VR1.tsv`; the round looked only at differences of one or two letters. The house
+conventions (avagraha, consonant-final words apart, ṇatva) have not been applied, and the PDFs have not been built from it yet.
 
 - `source/`: the text decoded from the PDFs' own font encoding (not OCR), copied unchanged from
   `lipi-drishti`, branch `gitapress-text`, where the method and the PDFs' checksums are recorded.
 - `scripts/cut.py`: turns `source/` into `TeX/`, `kandas.tex` and `REPORT.md`. Its header lists the
-  repairs it makes. **It overwrites `TeX/`: once proofreading has begun there, do not run it again.**
+  repairs it makes. **It overwrites `TeX/`, which now holds proofreading corrections: do not run it again.**
 - `scripts/fixes.tsv`: 49 verses corrected after comparing all of them with the text layer of the PDFs, read in
   its own order (`lipi-drishti`, branch `gitapress-text`, `gitapress/full/`): 38 where the decoder had put a
   line in a neighbouring verse, one it had dropped (1-1-100), ten with a wrong or undecoded letter.

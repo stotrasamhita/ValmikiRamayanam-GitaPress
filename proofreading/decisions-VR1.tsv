@@ -1,0 +1,114 @@
+id	verse	line	print	set	decision
+V0203	1-1-39	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:157	ते	गते	fix
+V0204	1-2-10	TeX/1-BalaKanda/bala-kanda-sarga-002.tex:40	पुमासं	पुमांसं	fix
+V0205	1-3-26	TeX/1-BalaKanda/bala-kanda-sarga-003.tex:104	अङ्गलीयकदानं	अङ्गुलीयकदानं	fix
+V0206	1-5-5	TeX/1-BalaKanda/bala-kanda-sarga-005.tex:21	निविष्ट	निविष्टः	fix
+V0207	1-9-10	TeX/1-BalaKanda/bala-kanda-sarga-009.tex:40	ब्राह्मणाञ्छ्रतसंवृद्धान्	ब्राह्मणाञ्छ्रुतसंवृद्धान्	fix
+V0208	1-11-7	TeX/1-BalaKanda/bala-kanda-sarga-011.tex:28	प्रतिगृह्यं	प्रतिगृह्य	fix
+V0209	1-15-15	TeX/1-BalaKanda/bala-kanda-sarga-015.tex:60	एतच्छ्रत्वा	एतच्छ्रुत्वा	fix
+V0210	1-18-54	TeX/1-BalaKanda/bala-kanda-sarga-018.tex:217	राजार्षिशब्देन	राजर्षिशब्देन	fix
+V0211	1-21-5	TeX/1-BalaKanda/bala-kanda-sarga-021.tex:20	जगद् सर्वं	जगत् सर्वं	fix
+V0212	1-23-11	TeX/1-BalaKanda/bala-kanda-sarga-023.tex:44	समरूद्गणम्	समरुद्गणम्	fix
+V0213	1-23-20	TeX/1-BalaKanda/bala-kanda-sarga-023.tex:80	पश्चादर्कुर्वन्नतिथिक्रियाम्	पश्चादकुर्वन्नतिथिक्रियाम्	fix
+V0214	1-26-2	TeX/1-BalaKanda/bala-kanda-sarga-026.tex:9	कौसिकस्येति	कौशिकस्येति	fix
+V0215	1-26-33	TeX/1-BalaKanda/bala-kanda-sarga-026.tex:132	ववनमब्रवीत्	वचनमब्रवीत्	fix
+V0216	1-33-13	TeX/1-BalaKanda/bala-kanda-sarga-033.tex:53	तस्यास्तुटोऽभवद्	तस्यास्तुष्टोऽभवद्	fix
+V0217	1-33-26	TeX/1-BalaKanda/bala-kanda-sarga-033.tex:105	गन्धर्वो	गन्धर्वी	fix
+V0218	1-34-16	TeX/1-BalaKanda/bala-kanda-sarga-034.tex:64	नभा	नभो	fix
+V0219	1-35-21	TeX/1-BalaKanda/bala-kanda-sarga-035.tex:86	रुद्रायाप्रतिरूपायं	रुद्रायाप्रतिरूपाय	fix
+V0220	1-36-24	TeX/1-BalaKanda/bala-kanda-sarga-036.tex:99	सुदुर्मेधो	सुदुर्मेधे	fix
+V0221	1-37-21	TeX/1-BalaKanda/bala-kanda-sarga-037.tex:85	पर्वतसंनद्ध	पर्वतसंनद्धं	fix
+V0222	1-37-31	TeX/1-BalaKanda/bala-kanda-sarga-037.tex:125	गङ्गायां	गङ्गाया	fix
+V0223	1-39-6	TeX/1-BalaKanda/bala-kanda-sarga-039.tex:25	तस्याश्वचर्या	तस्याश्वचर्यां	fix
+V0224	1-40-23	TeX/1-BalaKanda/bala-kanda-sarga-040.tex:93	पुत्रसहस्राणिं	पुत्रसहस्राणि	fix
+V0225	1-41-16	TeX/1-BalaKanda/bala-kanda-sarga-041.tex:65	सुपर्णमनिलोपम्	सुपर्णमनिलोपमम्	fix
+V0226	1-43-37	TeX/1-BalaKanda/bala-kanda-sarga-043.tex:148	जह्रुं	जह्नुं	fix
+V0638	1-46	TeX/1-BalaKanda/bala-kanda-sarga-046.tex:95	षट्चत्वारिशंः	षट्चत्वारिंशः	fix
+V0227	1-76-11	TeX/1-BalaKanda/bala-kanda-sarga-076.tex:45	जामदग्नयोऽसौ	जामदग्न्योऽसौ	fix
+V0228	2-1-37	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-001.tex:148	ह्यस्त	ह्यस्य	fix
+V0229	2-4-12	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-004.tex:49	अङ्गवद्भिः	अन्नवद्भिः	fix
+V0230	2-7-27	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-007.tex:108	मात्रेण	मात्रेव	fix
+V0231	2-9-2	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-009.tex:9	यौवराज्ये	यौवराज्येन	fix
+V0232	2-9-23	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-009.tex:92	प्रत्युदीक्षेया	प्रत्युदीक्षेथा	fix
+V0631	2-18-14	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-018.tex:57	मातृणां	मातॄणां	fix
+V0233	2-42-3	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-042.tex:13	तदाऽऽतश्च	तदाऽऽर्तश्च	fix
+V0234	2-52-11	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-052.tex:44	बध्वा	बद्ध्वा	fix
+V0235	2-56-1	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-056.tex:4	व्यातीतायामवसुप्तमनन्तरम्	व्यतीतायामवसुप्तमनन्तरम्	fix
+V0236	2-65-6	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-065.tex:24	व्याहृताःपुण्यशब्दाश्च	व्याहृताः पुण्यशब्दाश्च	fix
+V0237	2-91-75	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-091.tex:302	समुद्रेष्ववतिष्ठतः	समुद्गेष्ववतिष्ठतः	fix
+V0238	2-96-29	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-096.tex:117	शरैर्निभिन्नहृदयान्	शरैर्निर्भिन्नहृदयान्	fix
+V0239	2-104-8	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-104.tex:32	दर्दश	ददर्श	fix
+V0240	2-104-23	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-104.tex:93	वाक्यमब्रतीत्	वाक्यमब्रवीत्	fix
+V0241	2-106-17	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-106.tex:69	सर्वांस्त्रातुं	सर्वांस्त्रातु	fix
+V0242	2-109-2	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-109.tex:9	पथ्य संनिभम्	पथ्यसंनिभम्	fix
+V0243	2-111-10	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-111.tex:40	स्वापनोच्छादनेन	स्नापनोच्छादनेन	fix
+V0632	2-115-8	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:32	मातृः	मातॄः	fix
+V0244	2-116-5	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-116.tex:20	कश्चिद्	कच्चिद्	fix
+V0245	2-117-6	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-117.tex:25	महाभागं	महाभागां	fix
+V0246	3-35-14	TeX/3-AranyaKanda/aranya-kanda-sarga-035.tex:57	सुपणैर्गन्धर्वैः	सुपर्णैर्गन्धर्वैः	fix
+V0247	3-54-28	TeX/3-AranyaKanda/aranya-kanda-sarga-054.tex:112	युस्माकं	युष्माकं	fix
+V0248	3-68-18	TeX/3-AranyaKanda/aranya-kanda-sarga-068.tex:73	शिरौ	शिरो	fix
+V0249	3-68-22	TeX/3-AranyaKanda/aranya-kanda-sarga-068.tex:90	वलीयसा	बलीयसा	fix
+V0250	4-9-19	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-009.tex:76	चिह्नैस्तैर्भातरं	चिह्नैस्तैर्भ्रातरं	fix
+V0251	4-10-22	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-010.tex:88	विकान्तं	विक्रान्तं	fix
+V0252	4-43-4	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-043.tex:16	विक्रान्त	विक्रान्तां	fix
+V0253	4-57-16	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-057.tex:65	विचिंत्य	विचित्य	fix
+V0254	4-67-22	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-067.tex:90	प्वलमानः	प्लवमानः	fix
+V0255	5-8-5	TeX/5-SundaraKanda/sundara-kanda-sarga-008.tex:31	यशस्विनामग्न्यमुदामिवालयम्	यशस्विनामग्र्यमुदामिवालयम्	fix
+V0256	6-4-73	TeX/6-YuddhaKanda/yuddha-kanda-sarga-004.tex:296	करञ्चांश्च	करञ्जांश्च	fix
+V0257	6-13-3	TeX/6-YuddhaKanda/yuddha-kanda-sarga-013.tex:12	शत्रुनिर्बहण	शत्रुनिबर्हण	fix
+V0633	6-36-20	TeX/6-YuddhaKanda/yuddha-kanda-sarga-036.tex:81	मध्यमेऽस्थापयद	मध्यमेऽस्थापयद्	fix
+V0634	6-36-20	TeX/6-YuddhaKanda/yuddha-kanda-sarga-036.tex:81	गल्मेबहभिः	गुल्मे बहुभिः	fix
+V0258	6-38-4	TeX/6-YuddhaKanda/yuddha-kanda-sarga-038.tex:17	हता	हृता	fix
+V0259	6-63-45	TeX/6-YuddhaKanda/yuddha-kanda-sarga-063.tex:181	मृद्गतस्तरसा	मृद्नतस्तरसा	fix
+V0260	6-65-12	TeX/6-YuddhaKanda/yuddha-kanda-sarga-065.tex:49	राक्षसनामरिंदम	राक्षसानामरिंदम	fix
+V0261	6-67-140	TeX/6-YuddhaKanda/yuddha-kanda-sarga-067.tex:623	मृद्गन्तं	मृद्नन्तं	fix
+V0262	6-83-38	TeX/6-YuddhaKanda/yuddha-kanda-sarga-083.tex:153	विचिन्विता	विचिन्वता	fix
+V0263	6-87-30	TeX/6-YuddhaKanda/yuddha-kanda-sarga-087.tex:123	सर्वायुधसायकव्यम्	सर्वायुधसायकव्ययम्	fix
+V0635	6-92-43	TeX/6-YuddhaKanda/yuddha-kanda-sarga-092.tex:173	भु्ङ्क्ते	भुङ्क्ते	fix
+V0264	6-92-68	TeX/6-YuddhaKanda/yuddha-kanda-sarga-092.tex:276	सुहृद्धृतः	सुहृद्वृतः	fix
+V0265	6-96-13	TeX/6-YuddhaKanda/yuddha-kanda-sarga-096.tex:53	पतसु	पतत्सु	fix
+V0266	6-102-37	TeX/6-YuddhaKanda/yuddha-kanda-sarga-102.tex:150	अदृश्यतः	अदृश्यत	fix
+V0267	7-4-5	TeX/7-UttaraKanda/uttara-kanda-sarga-004.tex:20	कुम्भकर्णाश्च	कुम्भकर्णाच्च	fix
+V0268	7-12-10	TeX/7-UttaraKanda/uttara-kanda-sarga-012.tex:40	तस्माद् पुराद्	तस्मात् पुराद्	fix
+V0269	7-13-18	TeX/7-UttaraKanda/uttara-kanda-sarga-013.tex:72	कृत्यश्चारित्रसंग्रहः	कृतश्चारित्रसंग्रहः	fix
+V0270	7-15-18	TeX/7-UttaraKanda/uttara-kanda-sarga-015.tex:73	दुर्मतेः	दुर्मते	fix
+V0271	7-18-6	TeX/7-UttaraKanda/uttara-kanda-sarga-018.tex:24	अन्वेष्वपि	अन्येष्वपि	fix
+V0272	7-21-38	TeX/7-UttaraKanda/uttara-kanda-sarga-021.tex:153	निरुछ्वासमपोथयन्	निरुच्छ्वासमपोथयन्	fix
+V0273	7-23-52	TeX/7-UttaraKanda/uttara-kanda-sarga-023.tex:209	यथा	वृथा	fix
+V0274	7-31-18	TeX/7-UttaraKanda/uttara-kanda-sarga-031.tex:73	हितवत्संनिभं	हिमवत्संनिभं	fix
+V0275	7-43-15	TeX/7-UttaraKanda/uttara-kanda-sarga-043.tex:60	रावणाश्च	रावणश्च	fix
+V0276	7-45-23	TeX/7-UttaraKanda/uttara-kanda-sarga-045.tex:92	सीतां	सीता	fix
+V0277	7-46-19	TeX/7-UttaraKanda/uttara-kanda-sarga-046.tex:76	शिवमित्यब्रवीद्हृष्टो	शिवमित्यब्रवीद् हृष्टो	fix
+V0278	7-65-16	TeX/7-UttaraKanda/uttara-kanda-sarga-065.tex:64	तं	त्वं	fix
+V0279	7-81-4	TeX/7-UttaraKanda/uttara-kanda-sarga-081.tex:17	क्रुद्धादग्निशिखामिव	क्रुद्धामग्निशिखामिव	fix
+V0280	7-88-20	TeX/7-UttaraKanda/uttara-kanda-sarga-088.tex:80	वाक्यमाव्यक्तपदं	वाक्यमव्यक्तपदं	fix
+V0636	7-88-23	TeX/7-UttaraKanda/uttara-kanda-sarga-088.tex:93	भर्तृन्	भर्तॄन्	fix
+V0637	7-91-24	TeX/7-UttaraKanda/uttara-kanda-sarga-091.tex:97	मातृस्तथा	मातॄस्तथा	fix
+V0281	7-99-16	TeX/7-UttaraKanda/uttara-kanda-sarga-099.tex:65	त्रिदेवे	त्रिदिवे	fix
+V0282	1-7-7	TeX/1-BalaKanda/bala-kanda-sarga-007.tex:28	शस्त्रज्ञा	शस्त्रज्ञा	keep the print
+V0283	1-14-28	TeX/1-BalaKanda/bala-kanda-sarga-014.tex:113	शिल्पकर्मणि	शिल्पकर्मणि	keep the print
+V0284	1-22-23	TeX/1-BalaKanda/bala-kanda-sarga-022.tex:95	ससुखं	ससुखं	keep the print
+V0285	1-27-14	TeX/1-BalaKanda/bala-kanda-sarga-027.tex:57	गन्धर्वमस्त्रं	गान्धर्वमस्त्रं	fix
+V0286	1-28-6	TeX/1-BalaKanda/bala-kanda-sarga-028.tex:25	नैरास्यविमलावुभौ	नैरास्यविमलावुभौ	keep the print
+V0287	2-48-25	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-048.tex:100	सर्वमनालम्भमनायकम्	सर्वमनालम्बमनायकम्	fix
+V0288	2-71-27	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-071.tex:110	सरक्तां	संरक्तां	fix
+V0289	2-82-20	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-082.tex:80	मार्गशोधकदक्षकाः	मार्गशोधकदक्षकाः	keep the print
+V0290	2-90-18	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-090.tex:72	तं	तं	keep the print
+V0291	2-91-53	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-091.tex:213	उच्छोद्य	उच्छाद्य	fix
+V0292	2-105-5	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-105.tex:21	दुरावरं	दुरावरं	keep the print
+V0293	2-105-12	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-105.tex:48	तथानुयाने	तवानुयाने	fix
+V0294	6-5-11	TeX/6-YuddhaKanda/yuddha-kanda-sarga-005.tex:44	केदारस्येव केदारः	केदारस्येव केदारः	keep the print
+V0295	6-43-28	TeX/6-YuddhaKanda/yuddha-kanda-sarga-043.tex:114	सुराट्ट	पुराट्ट	fix
+V0296	6-87-24	TeX/6-YuddhaKanda/yuddha-kanda-sarga-087.tex:98	वैरत्वं	वैरित्वं	fix
+V0297	6-89-35	TeX/6-YuddhaKanda/yuddha-kanda-sarga-089.tex:142	विहितं	पिहितं	fix
+V0298	7-7-54	TeX/7-UttaraKanda/uttara-kanda-sarga-007.tex:226	असिप्रहारैर्द्विविधाविभिन्नाः	असिप्रहारैर्द्विविधा विभिन्नाः	fix
+V0299	7-18-12	TeX/7-UttaraKanda/uttara-kanda-sarga-018.tex:49	कं	कं	keep the print
+V0300	7-21-17	TeX/7-UttaraKanda/uttara-kanda-sarga-021.tex:68	रुक्षांश्च	रूक्षांश्च	fix
+V0301	7-25-28	TeX/7-UttaraKanda/uttara-kanda-sarga-025.tex:113	दुर्मतेः	दुर्मतेः	keep the print
+V0302	7-35-5	TeX/7-UttaraKanda/uttara-kanda-sarga-035.tex:21	दृष्टा	दृष्टा	keep the print
+V0303	7-36-10	TeX/7-UttaraKanda/uttara-kanda-sarga-036.tex:41	मालामुत्क्षेप्येदं	मालामुत्क्षेप्येदं	keep the print
+V0304	7-59-11	TeX/7-UttaraKanda/uttara-kanda-sarga-059.tex:45	प्रतिगृहीष्यामि	प्रतिग्रहीष्यामि	fix
+V0305	7-89-1	TeX/7-UttaraKanda/uttara-kanda-sarga-089.tex:5	च ब्रूतामुभौ	चाब्रूतामुभौ	fix
+-	5-51-6	TeX/5-SundaraKanda/sundara-kanda-sarga-051.tex:24	भ्राता	भ्रात्रा	fix
+-	5-33 colophon	TeX/5-SundaraKanda/sundara-kanda-sarga-033.tex:127	वाल्मीये	वाल्मीकीये	fix
