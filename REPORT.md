@@ -2,7 +2,8 @@
 
 Moved back to their own sarga: 398 closing verses. Sargas put back in number order: 25.
 Verses replaced from scripts/fixes.tsv: 49.
-Each line below needs the printed page.
+The print repeats a number in these three places (63 63 65, 25 25 27, 22 22 24), so the running number is right:
+looked up in the PDFs' text on 2026-12-28.
 
 - 6-17-64: the number is 63 in the text
 - 6-61-26: the number is 25 in the text
