@@ -58,3 +58,15 @@ commentaries' texts have the printed word too, so on Karthik's decision the prin
 evidence. Their rows in the VR1 and VR2 lists now say "keep the print". 7-21-17 stays रूक्षांश्च, the usual spelling, though that
 edition prints रुक्षांश्च like Gita Press. 7-23-52 stays वृथा: the Tilaka text has यथा, but Gita Press translates "in vain". Not
 seen in that edition, but plain slips: 2-18-14 मातृणां, 4-67-22 प्वलमानः.
+
+# Proofreading round VR4 (2026-12-29)
+
+The proofreader's word and metre checks were run again on the corrected text and showed nothing new. Its corpus checks were
+run on the Rāmāyaṇa for the first time: near-miss words (`neardup.py`), moved letters, run-together words, doubled words, case
+endings, sandhi, repha, class nasals and unsplit consonant-final words. `decisions-VR4.tsv` lists the 14 corrections Karthik
+approved: 4 misprints, looked at on the Gita Press page and in the commentary edition; 6 of spacing; 1 avagraha; 3 of sandhi.
+
+- `neardup.py` skips a word that occurs more than twice in the texts, and no check sees a wrong word that is itself a good
+  word and fits the metre. `metrefix.py` and `metrerepair.py` were not run.
+- Looked wrong but right: 4-24-18 अंहो ("sin"), 6-67-171 हिमवत् प्रकाशं (English "like the Himālaya"; the commentary edition
+  has हि महत्प्रकाशं), 3-66-11 नेत्रौ (Tilaka).
