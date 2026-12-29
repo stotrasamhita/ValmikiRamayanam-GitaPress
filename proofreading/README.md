@@ -63,8 +63,8 @@ seen in that edition, but plain slips: 2-18-14 मातृणां, 4-67-22 �
 
 The proofreader's word and metre checks were run again on the corrected text and showed nothing new. Its corpus checks were
 run on the Rāmāyaṇa for the first time: near-miss words (`neardup.py`), moved letters, run-together words, doubled words, case
-endings, sandhi, repha, class nasals and unsplit consonant-final words. `decisions-VR4.tsv` lists the 14 corrections Karthik
-approved: 4 misprints, looked at on the Gita Press page and in the commentary edition; 6 of spacing; 1 avagraha; 3 of sandhi.
+endings, sandhi, repha, class nasals and unsplit consonant-final words. `decisions-VR4.tsv` lists the 16 corrections Karthik
+approved (the last two found by the house-style check): 5 misprints, looked at on the Gita Press page and in the commentary edition (2-70-30 on the page only); 7 of spacing; 1 avagraha; 3 of sandhi.
 
 - `neardup.py` skips a word that occurs more than twice in the texts, and no check sees a wrong word that is itself a good
   word and fits the metre. `metrefix.py` and `metrerepair.py` were not run.
