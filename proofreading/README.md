@@ -9,7 +9,7 @@ Tokunaga's text of the critical edition as a third witness. Only differences of 
   - ValmikiRamayanam: slips (325).
   - The first issue also had 202 conversion rows (V0001 to V0202). On 2026-12-27 the decoder was fixed instead and
     the text made again, so they are gone; five of the words turned out to be the print's own and are in misprints.
-- `decisions-VR1.tsv`: what Karthik decided for the Gita Press rows, applied to `TeX/` on 2026-12-28: 99 fixed (87
+- `decisions-VR1.tsv`: what Karthik decided for the Gita Press rows, applied to `TeX/` on 2026-12-28 (16 were put back in VR3): 99 fixed (87
   misprints, 12 of the doubtful), 12 left as printed, and two misprints the round had missed (5-51-6, 5-33 colophon).
   The slips in `ValmikiRamayanam` were not applied: that repository is being retired.
 - `variants-VR1.tsv`: other small differences, not proposed as corrections: variants, spelling, spacing, and some
@@ -26,8 +26,8 @@ used the metre of every line, the proofreader's own word and metre checks agains
 texts agree but Tokunaga's critical text differs, the half verses VR1 left out, and the sarga headings and colophons.
 The lines the checks flagged were read, not every verse: a misprint that makes another real word can remain.
 
-- `decisions-VR2.tsv`: the corrections Karthik approved: 40 misprints in verses, 9 in headings and colophons, 14 of
-  spacing only; and three readings first corrected, then put back (next section). The misprints were looked at on the
+- `decisions-VR2.tsv`: the corrections Karthik approved: 37 misprints in verses, 9 in headings and colophons, 14 of
+  spacing only; and six readings first corrected, then put back (next section). The misprints were looked at on the
   page and are printed that way.
 
 ## The commentaries (2026-12-29)
@@ -53,8 +53,8 @@ renders a different word.**
 - Left as printed: 1-28-7 सार्चिमाली (Tilaka: सार्चिमाल्यादयः), 7-2-26 श्रम्यमाण- (Govindarāja; Tilaka श्राम्यमाण-),
   7-7-50 महाभ्रः (Tilaka, Śiromaṇi), 7-95-17 निश्चयम् (Tilaka; a syllable short there too; Govindarāja निश्चयं वै).
 
-The other verse corrections of VR1 and VR2 (133) were then read against the same edition. `proposed-VR3.tsv` lists the
-19 where the print has a reading the commentaries' texts also have, so the correction should be undone. **Proposed only,
-not applied to `TeX/`: Karthik has yet to decide.** Also for him: 7-21-17 रुक्षांश्च (that edition prints it so too; the usual
-spelling is रूक्ष). 7-23-52 वृथा stays: the Tilaka text has यथा, but Gita Press translates "in vain". Not seen in that
-edition, but plain slips: 2-18-14 मातृणां, 4-67-22 प्वलमानः.
+The other verse corrections of VR1 and VR2 (133) were then read against the same edition (round VR3). In 19 the
+commentaries' texts have the printed word too, so on Karthik's decision the print was put back: `decisions-VR3.tsv`, with the
+evidence. Their rows in the VR1 and VR2 lists now say "keep the print". 7-21-17 stays रूक्षांश्च, the usual spelling, though that
+edition prints रुक्षांश्च like Gita Press. 7-23-52 stays वृथा: the Tilaka text has यथा, but Gita Press translates "in vain". Not
+seen in that edition, but plain slips: 2-18-14 मातृणां, 4-67-22 प्वलमानः.

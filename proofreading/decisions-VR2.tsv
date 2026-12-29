@@ -23,7 +23,7 @@ verse	line	print	set	decision
 2-96 colophon	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-096.tex:124	षण्णनवतितमः सर्ग	षण्णवतितमः सर्गः	fix
 2-109-5	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-109.tex:20	अनार्यस्त्वार्य संस्थानः	अनार्यस्त्वार्यसंस्थानः	spacing
 2-115-8	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:33	श्रीमान्शत्रु	श्रीमान् शत्रु	spacing
-3-16-19	TeX/3-AranyaKanda/aranya-kanda-sarga-016.tex:76	आग्राह्यवीर्यः	अग्राह्यवीर्यः	fix
+3-16-19	TeX/3-AranyaKanda/aranya-kanda-sarga-016.tex:76	आग्राह्यवीर्यः	आग्राह्यवीर्यः	keep the print
 3-39 heading	TeX/3-AranyaKanda/aranya-kanda-sarga-039.tex:1	एकोनचत्वरिंशः	एकोनचत्वारिंशः	fix
 3-39 colophon	TeX/3-AranyaKanda/aranya-kanda-sarga-039.tex:106	एकोनचत्वारिंशःसर्गः	एकोनचत्वारिंशः सर्गः	spacing
 3-41-12	TeX/3-AranyaKanda/aranya-kanda-sarga-041.tex:48	भुज्यन्ते	भुज्यन्ते	keep the print
@@ -46,7 +46,7 @@ verse	line	print	set	decision
 5-20-24	TeX/5-SundaraKanda/sundara-kanda-sarga-020.tex:97	मत्प्रासादाल्लल	मत्प्रसादाल्लल	fix
 5-64-39	TeX/5-SundaraKanda/sundara-kanda-sarga-064.tex:157	सोऽभवद्हृष्ट	सोऽभवद् हृष्ट	spacing
 5-68-6	TeX/5-SundaraKanda/sundara-kanda-sarga-068.tex:25	दुखाद्	दुःखाद्	fix
-6-2-9	TeX/6-YuddhaKanda/yuddha-kanda-sarga-002.tex:37	बद्ध्येद्	बध्येद्	fix
+6-2-9	TeX/6-YuddhaKanda/yuddha-kanda-sarga-002.tex:37	बद्ध्येद्	बद्ध्येद्	keep the print
 6-4-56	TeX/6-YuddhaKanda/yuddha-kanda-sarga-004.tex:227	नखद्रंष्ट्रा	नखदंष्ट्रा	fix
 6-4-120	TeX/6-YuddhaKanda/yuddha-kanda-sarga-004.tex:487	प्रवलान्तमिवोर्मिभिः	प्रवल्गन्तमिवोर्मिभिः	fix
 6-24-36	TeX/6-YuddhaKanda/yuddha-kanda-sarga-024.tex:146	युद्धेरन्	युध्येरन्	fix
@@ -56,7 +56,7 @@ verse	line	print	set	decision
 6-71 heading	TeX/6-YuddhaKanda/yuddha-kanda-sarga-071.tex:1	एकसप्ततिम सर्गः	एकसप्ततितमः सर्गः	fix
 6-78-21	TeX/6-YuddhaKanda/yuddha-kanda-sarga-078.tex:87	रजनिचराःपरि	रजनिचराः परि	spacing
 6-82-25	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:101	जुहवेन्द्रजित्	जुहवेन्द्रजित्	keep the print
-6-89-26	TeX/6-YuddhaKanda/yuddha-kanda-sarga-089.tex:105	दुरासादः	दुरासदः	fix
+6-89-26	TeX/6-YuddhaKanda/yuddha-kanda-sarga-089.tex:105	दुरासादः	दुरासादः	keep the print
 6-92-19	TeX/6-YuddhaKanda/yuddha-kanda-sarga-092.tex:77	व्यक्तमिवज्वलन्	व्यक्तमिव ज्वलन्	spacing
 6-92-61	TeX/6-YuddhaKanda/yuddha-kanda-sarga-092.tex:245	बिना ग्रह	विना ग्रह	fix
 6-120 colophon	TeX/6-YuddhaKanda/yuddha-kanda-sarga-120.tex:101	श्रीमद्रामायणेवाल्मीकीये	श्रीमद्रामायणे वाल्मीकीये	spacing
