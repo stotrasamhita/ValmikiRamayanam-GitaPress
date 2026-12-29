@@ -7,8 +7,8 @@ whose readings and verse divisions differ.
 **State: two proofreading rounds applied (VR1 and VR2, 2026-12-28), then checked against the commentaries (VR3, 2026-12-29).**
 The text follows the print except for the misprints corrected in them, listed in `proofreading/decisions-VR1.tsv` and
 `decisions-VR2.tsv`; `decisions-VR3.tsv` lists the readings put back as printed,
-and `decisions-VR4.tsv` 16 later corrections (2026-12-29). The house conventions (avagraha,
-consonant-final words apart, ṇatva) have not been applied, and the PDFs have not been built from it yet.
+and `decisions-VR4.tsv` 16 later corrections (2026-12-29). The house conventions were
+applied on top (`house-VR5.tsv`); the text before them, as printed, is commit `4835de0`. The PDFs have not been built from it yet.
 
 - `source/`: the text decoded from the PDFs' own font encoding (not OCR), copied unchanged from
   `lipi-drishti`, branch `gitapress-text`, where the method and the PDFs' checksums are recorded.

@@ -70,3 +70,18 @@ approved (the last two found by the house-style check): 5 misprints, looked at o
   word and fits the metre. `metrefix.py` and `metrerepair.py` were not run.
 - Looked wrong but right: 4-24-18 अंहो ("sin"), 6-67-171 हिमवत् प्रकाशं (English "like the Himālaya"; the commentary edition
   has हि महत्प्रकाशं), 3-66-11 नेत्रौ (Tilaka).
+
+# House conventions, VR5 (2026-12-29)
+
+The text as Gita Press prints it, with only the misprints corrected, is commit `4835de0` (the "-orig" text). The house
+conventions were applied on top of it, by rule, on Karthik's decision. `house-VR5.tsv` has one row for each change:
+
+- class nasal inside a word, 3,482 (लङ्का, सङ्ख्ये, किञ्चित्);
+- avagraha, 419 (वाऽपि, चाऽऽत्मानं): elisions after common short words and in words the gold texts know. Others remain;
+- consonant-final words written apart, 169 (तद् वाक्यं);
+- -न् before श, 31: -ञ्श- became -न् श-; -ञ्छ- stays;
+- rare spellings, 8: मूर्च्छित, शूर्पणखा, कोसल, गर्धिन्.
+
+Kept as printed: निःस्वन, निःश्वस्य, दुःसह; बद्ध्य/युद्ध्य; हनुमान्/हनूमान्; कैकयी/कैकेयी. Not changed, after reading: तदागच्छ (तद् आगच्छ),
+सायं "evening", तदाश्रमे, तत्तोयविक्लेदं. `proof.py style` still lists about 210 places; they are its wrong suggestions
+(निर् यान्तं, मुनेऽस्तु), so never run it here with `--apply all`. A comparison that ignores these spellings finds the two texts identical.
