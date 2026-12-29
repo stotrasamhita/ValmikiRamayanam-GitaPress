@@ -8,7 +8,7 @@ whose readings and verse divisions differ.
 The text follows the print except for the misprints corrected in them, listed in `proofreading/decisions-VR1.tsv` and
 `decisions-VR2.tsv`; `decisions-VR3.tsv` lists the readings put back as printed,
 and `decisions-VR4.tsv` 16 later corrections (2026-12-29). The house conventions were
-applied on top (`house-VR5.tsv`); the text before them, as printed, is commit `4835de0`. The PDFs have not been built from it yet.
+applied on top (`house-VR5.tsv`); the text before them, as printed, is `kandas-orig.tex` (one file; never edit it). The PDFs have not been built from it yet.
 
 - `source/`: the text decoded from the PDFs' own font encoding (not OCR), copied unchanged from
   `lipi-drishti`, branch `gitapress-text`, where the method and the PDFs' checksums are recorded.
