@@ -76,7 +76,7 @@ approved (the last two found by the house-style check): 5 misprints, looked at o
 The text as Gita Press prints it, with only the misprints corrected, is commit `4835de0` (the "-orig" text). The house
 conventions were applied on top of it, by rule, on Karthik's decision. `house-VR5.tsv` has one row for each change:
 
-- class nasal inside a word, 3,482 (लङ्का, सङ्ख्ये, किञ्चित्);
+- class nasal inside a word, 3,500 (लङ्का, सङ्ख्ये, किञ्चित्, सन्न्यस्य); संज्ञा keeps its anusvāra;
 - avagraha, 419 (वाऽपि, चाऽऽत्मानं): elisions after common short words and in words the gold texts know. Others remain;
 - consonant-final words written apart, 169 (तद् वाक्यं);
 - -न् before श, 31: -ञ्श- became -न् श-; -ञ्छ- stays;

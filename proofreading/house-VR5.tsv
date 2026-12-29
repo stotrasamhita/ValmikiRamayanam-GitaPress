@@ -422,7 +422,11 @@ rule	verse	line	print	house form
 1 class nasal	2-114-4	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-114.tex:16	घर्मतप्तविहंगमाम्	घर्मतप्तविहङ्गमाम्
 1 class nasal	2-115-1	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:5	शोकसंतप्तो	शोकसन्तप्तो
 1 class nasal	2-115-11	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:44	गजाश्वरथसंकुलम्	गजाश्वरथसङ्कुलम्
+1 class nasal	2-115-14	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:56	संन्यासमुत्तमम्	सन्न्यासमुत्तमम्
+1 class nasal	2-115-15	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:60	संन्यासं	सन्न्यासं
 1 class nasal	2-115-15	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:61	दुःखसंतप्तः	दुःखसन्तप्तः
+1 class nasal	2-115-17	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:68	संन्यासो	सन्न्यासो
+1 class nasal	2-115-20	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:80	संन्यासं	सन्न्यासं
 1 class nasal	2-115-24	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:96	रामागमनमाकांक्षन्	रामागमनमाकाङ्क्षन्
 1 class nasal	2-115-27	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-115.tex:109	किंचिद्	किञ्चिद्
 1 class nasal	2-116-22	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-116.tex:88	संदेहो	सन्देहो
@@ -663,6 +667,7 @@ rule	verse	line	print	house form
 1 class nasal	2-45-10	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-045.tex:40	संतप्येद्	सन्तप्येद्
 1 class nasal	2-45-14	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-045.tex:56	जात्यास्तुरंगमाः	जात्यास्तुरङ्गमाः
 1 class nasal	2-45-18	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-045.tex:73	संनिकृष्टपदन्यासो	सन्निकृष्टपदन्यासो
+1 class nasal	2-45-2	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-045.tex:9	संन्यवर्तन्त	सन्न्यवर्तन्त
 1 class nasal	2-45-20	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-045.tex:81	परमसंतप्ता	परमसन्तप्ता
 1 class nasal	2-45-23	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-045.tex:92	रश्मिसंतापितस्य	रश्मिसन्तापितस्य
 1 class nasal	2-45-31	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-045.tex:124	निश्चेष्टाहारसंचारा	निश्चेष्टाहारसञ्चारा
@@ -724,6 +729,7 @@ rule	verse	line	print	house form
 1 class nasal	2-54-5	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-054.tex:21	संनिहितो	सन्निहितो
 1 class nasal	2-54-8	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-054.tex:33	संधौ	सन्धौ
 1 class nasal	2-55-1	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-055.tex:4	राजपुत्रावरिंदमौ	राजपुत्रावरिन्दमौ
+1 class nasal	2-55-10	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-055.tex:41	संन्यवर्तत	सन्न्यवर्तत
 1 class nasal	2-55-14	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-055.tex:57	काष्ठसंघाटमथो	काष्ठसङ्घाटमथो
 1 class nasal	2-55-18	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-055.tex:73	संघाटं	सङ्घाटं
 1 class nasal	2-55-22	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-055.tex:90	संतेरुर्यमुनां	सन्तेरुर्यमुनां
@@ -940,6 +946,7 @@ rule	verse	line	print	house form
 1 class nasal	2-99-38	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-099.tex:153	किंचन	किञ्चन
 1 class nasal	2-99-39	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-099.tex:157	आर्येत्येवाभिसंक्रुश्य	आर्येत्येवाभिसङ्क्रुश्य
 1 class nasal	2-99-7	TeX/2-AyodhyaKanda/ayodhya-kanda-sarga-099.tex:28	संचयान्	सञ्चयान्
+1 class nasal	3-1-15	TeX/3-AranyaKanda/aranya-kanda-sarga-001.tex:61	संन्यवेशयन्	सन्न्यवेशयन्
 1 class nasal	3-1-3	TeX/3-AranyaKanda/aranya-kanda-sarga-001.tex:13	पक्षिसंघैः	पक्षिसङ्घैः
 1 class nasal	3-10-9	TeX/3-AranyaKanda/aranya-kanda-sarga-010.tex:37	द्विजसंनिधौ	द्विजसन्निधौ
 1 class nasal	3-11-19	TeX/3-AranyaKanda/aranya-kanda-sarga-011.tex:76	संक्रीडमानानामेष	सङ्क्रीडमानानामेष
@@ -1244,9 +1251,11 @@ rule	verse	line	print	house form
 1 class nasal	3-8-10	TeX/3-AranyaKanda/aranya-kanda-sarga-008.tex:40	मुनिपुंगवः	मुनिपुङ्गवः
 1 class nasal	3-8-7	TeX/3-AranyaKanda/aranya-kanda-sarga-008.tex:28	सहैभिर्मुनिपुंगवैः	सहैभिर्मुनिपुङ्गवैः
 1 class nasal	3-9-24	TeX/3-AranyaKanda/aranya-kanda-sarga-009.tex:97	कथंचन	कथञ्चन
+1 class nasal	3-9-29	TeX/3-AranyaKanda/aranya-kanda-sarga-009.tex:117	संन्यस्य	सन्न्यस्य
 1 class nasal	3-9-7	TeX/3-AranyaKanda/aranya-kanda-sarga-009.tex:28	सत्यसंधश्च	सत्यसन्धश्च
 1 class nasal	4-1-101	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-001.tex:407	संचरन्तस्ततस्ततः	सञ्चरन्तस्ततस्ततः
 1 class nasal	4-1-121	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-001.tex:487	किंचिदपि	किञ्चिदपि
+1 class nasal	4-1-123	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-001.tex:494	संन्यस्य	सन्न्यस्य
 1 class nasal	4-1-15	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-001.tex:60	मत्तकोकिलसंनादैर्नर्तयन्निव	मत्तकोकिलसन्नादैर्नर्तयन्निव
 1 class nasal	4-1-15	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-001.tex:61	शैलकंदरनिष्क्रान्तः	शैलकन्दरनिष्क्रान्तः
 1 class nasal	4-1-20	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-001.tex:80	पुष्पसंछन्नशिखरा	पुष्पसञ्छन्नशिखरा
@@ -1905,6 +1914,7 @@ rule	verse	line	print	house form
 1 class nasal	5-35-21	TeX/5-SundaraKanda/sundara-kanda-sarga-035.tex:84	संग्रहानुग्रहे	सङ्ग्रहानुग्रहे
 1 class nasal	5-35-24	TeX/5-SundaraKanda/sundara-kanda-sarga-035.tex:96	संगतौ	सङ्गतौ
 1 class nasal	5-35-25	TeX/5-SundaraKanda/sundara-kanda-sarga-035.tex:101	बहुपादपसंकुले	बहुपादपसङ्कुले
+1 class nasal	5-35-44	TeX/5-SundaraKanda/sundara-kanda-sarga-035.tex:176	संन्यवेशयत्	सन्न्यवेशयत्
 1 class nasal	5-35-63	TeX/5-SundaraKanda/sundara-kanda-sarga-035.tex:252	स्वामिसंदेशान्निराशानां	स्वामिसन्देशान्निराशानां
 1 class nasal	5-35-79	TeX/5-SundaraKanda/sundara-kanda-sarga-035.tex:315	संतापं	सन्तापं
 1 class nasal	5-35-9	TeX/5-SundaraKanda/sundara-kanda-sarga-035.tex:36	तेजसाऽऽदित्यसंकाशः	तेजसाऽऽदित्यसङ्काशः
@@ -2043,6 +2053,7 @@ rule	verse	line	print	house form
 1 class nasal	5-54-51	TeX/5-SundaraKanda/sundara-kanda-sarga-054.tex:239	संचिन्त्य	सञ्चिन्त्य
 1 class nasal	5-54-7	TeX/5-SundaraKanda/sundara-kanda-sarga-054.tex:29	ह्यसंत्रस्तः	ह्यसन्त्रस्तः
 1 class nasal	5-55-1	TeX/5-SundaraKanda/sundara-kanda-sarga-055.tex:4	संदीप्यमानां	सन्दीप्यमानां
+1 class nasal	5-55-12	TeX/5-SundaraKanda/sundara-kanda-sarga-055.tex:49	प्राणसंन्यासो	प्राणसन्न्यासो
 1 class nasal	5-55-19	TeX/5-SundaraKanda/sundara-kanda-sarga-055.tex:77	शोकसंतापपीडिताः	शोकसन्तापपीडिताः
 1 class nasal	5-55-20	TeX/5-SundaraKanda/sundara-kanda-sarga-055.tex:80	लुप्तधर्मार्थसंग्रहः	लुप्तधर्मार्थसङ्ग्रहः
 1 class nasal	5-56-12	TeX/5-SundaraKanda/sundara-kanda-sarga-056.tex:48	संकुलां	सङ्कुलां
@@ -2104,6 +2115,7 @@ rule	verse	line	print	house form
 1 class nasal	5-64-27	TeX/5-SundaraKanda/sundara-kanda-sarga-064.tex:108	शोकसंतप्तं	शोकसन्तप्तं
 1 class nasal	5-64-32	TeX/5-SundaraKanda/sundara-kanda-sarga-064.tex:129	संदेहो	सन्देहो
 1 class nasal	5-64-36	TeX/5-SundaraKanda/sundara-kanda-sarga-064.tex:144	संगताः	सङ्गताः
+1 class nasal	5-65-12	TeX/5-SundaraKanda/sundara-kanda-sarga-065.tex:48	संन्यस्य	सन्न्यस्य
 1 class nasal	5-65-16	TeX/5-SundaraKanda/sundara-kanda-sarga-065.tex:64	कथंचित्	कथञ्चित्
 1 class nasal	5-65-27	TeX/5-SundaraKanda/sundara-kanda-sarga-065.tex:109	संतारः	सन्तारः
 1 class nasal	5-65-4	TeX/5-SundaraKanda/sundara-kanda-sarga-065.tex:16	रामसंनिधौ	रामसन्निधौ
@@ -2174,6 +2186,7 @@ rule	verse	line	print	house form
 1 class nasal	6-101-32	TeX/6-YuddhaKanda/yuddha-kanda-sarga-101.tex:129	संधानीं	सन्धानीं
 1 class nasal	6-101-33	TeX/6-YuddhaKanda/yuddha-kanda-sarga-101.tex:132	संजीवनार्थं	सञ्जीवनार्थं
 1 class nasal	6-101-37	TeX/6-YuddhaKanda/yuddha-kanda-sarga-101.tex:149	संचिन्त्य	सञ्चिन्त्य
+1 class nasal	6-101-40	TeX/6-YuddhaKanda/yuddha-kanda-sarga-101.tex:161	संन्यस्य	सन्न्यस्य
 1 class nasal	6-101-40	TeX/6-YuddhaKanda/yuddha-kanda-sarga-101.tex:162	किंचिद्धनुमान्	किञ्चिद्धनुमान्
 1 class nasal	6-101-44	TeX/6-YuddhaKanda/yuddha-kanda-sarga-101.tex:177	संक्षोदयित्वा	सङ्क्षोदयित्वा
 1 class nasal	6-101-56	TeX/6-YuddhaKanda/yuddha-kanda-sarga-101.tex:225	संख्ये	सङ्ख्ये
@@ -2195,6 +2208,7 @@ rule	verse	line	print	house form
 1 class nasal	6-103-24	TeX/6-YuddhaKanda/yuddha-kanda-sarga-103.tex:97	शत्रोर्निधनकांक्षिणः	शत्रोर्निधनकाङ्क्षिणः
 1 class nasal	6-104-1	TeX/6-YuddhaKanda/yuddha-kanda-sarga-104.tex:4	सुसंक्रुद्धः	सुसङ्क्रुद्धः
 1 class nasal	6-104-24	TeX/6-YuddhaKanda/yuddha-kanda-sarga-104.tex:96	संतुष्टस्तेन	सन्तुष्टस्तेन
+1 class nasal	6-104-26	TeX/6-YuddhaKanda/yuddha-kanda-sarga-104.tex:106	संन्यवर्तत	सन्न्यवर्तत
 1 class nasal	6-104-8	TeX/6-YuddhaKanda/yuddha-kanda-sarga-104.tex:32	हितकांक्षिणः	हितकाङ्क्षिणः
 1 class nasal	6-105-13	TeX/6-YuddhaKanda/yuddha-kanda-sarga-105.tex:53	विन्ध्यवीथीप्लवंगमः	विन्ध्यवीथीप्लवङ्गमः
 1 class nasal	6-105-31	TeX/6-YuddhaKanda/yuddha-kanda-sarga-105.tex:126	निशिचरपतिसंक्षयं	निशिचरपतिसङ्क्षयं
@@ -2325,6 +2339,7 @@ rule	verse	line	print	house form
 1 class nasal	6-128-29	TeX/6-YuddhaKanda/yuddha-kanda-sarga-128.tex:117	चन्द्रसंकाशं	चन्द्रसङ्काशं
 1 class nasal	6-128-45	TeX/6-YuddhaKanda/yuddha-kanda-sarga-128.tex:182	मुक्तावैदूर्यसंकीर्णं	मुक्तावैदूर्यसङ्कीर्णं
 1 class nasal	6-128-5	TeX/6-YuddhaKanda/yuddha-kanda-sarga-128.tex:21	मार्गमरिंदम	मार्गमरिन्दम
+1 class nasal	6-128-59	TeX/6-YuddhaKanda/yuddha-kanda-sarga-128.tex:238	संन्यवेशयत्	सन्न्यवेशयत्
 1 class nasal	6-128-63	TeX/6-YuddhaKanda/yuddha-kanda-sarga-128.tex:254	संगतैः	सङ्गतैः
 1 class nasal	6-128-69	TeX/6-YuddhaKanda/yuddha-kanda-sarga-128.tex:277	चन्द्रसंकाशं	चन्द्रसङ्काशं
 1 class nasal	6-128-87	TeX/6-YuddhaKanda/yuddha-kanda-sarga-128.tex:349	परंतपः	परन्तपः
@@ -2939,6 +2954,7 @@ rule	verse	line	print	house form
 1 class nasal	6-82-20	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:81	संनिवार्य	सन्निवार्य
 1 class nasal	6-82-21	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:84	संनिवर्तध्वं	सन्निवर्तध्वं
 1 class nasal	6-82-24	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:96	शनैरसंत्रस्तः	शनैरसन्त्रस्तः
+1 class nasal	6-82-24	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:96	संन्यवर्तत	सन्न्यवर्तत
 1 class nasal	6-82-27	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:109	संध्यागत	सन्ध्यागत
 1 class nasal	6-82-3	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:12	प्लवंगमाः	प्लवङ्गमाः
 1 class nasal	6-82-5	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:20	सुसंक्रुद्धा	सुसङ्क्रुद्धा
@@ -3111,6 +3127,7 @@ rule	verse	line	print	house form
 1 class nasal	7-104-2	TeX/7-UttaraKanda/uttara-kanda-sarga-104.tex:8	परपुरंजय	परपुरञ्जय
 1 class nasal	7-104-4	TeX/7-UttaraKanda/uttara-kanda-sarga-104.tex:16	संक्षिप्य	सङ्क्षिप्य
 1 class nasal	7-104-7	TeX/7-UttaraKanda/uttara-kanda-sarga-104.tex:28	दिव्येऽर्कसंकाशे	दिव्येऽर्कसङ्काशे
+1 class nasal	7-104-8	TeX/7-UttaraKanda/uttara-kanda-sarga-104.tex:32	संन्यस्तभारो	सन्न्यस्तभारो
 1 class nasal	7-105-17	TeX/7-UttaraKanda/uttara-kanda-sarga-105.tex:69	सुसंतप्तः	सुसन्तप्तः
 1 class nasal	7-105-7	TeX/7-UttaraKanda/uttara-kanda-sarga-105.tex:29	संततिः	सन्ततिः
 1 class nasal	7-105-8	TeX/7-UttaraKanda/uttara-kanda-sarga-105.tex:33	घोरसंकाशं	घोरसङ्काशं
@@ -3427,6 +3444,7 @@ rule	verse	line	print	house form
 1 class nasal	7-8-9	TeX/7-UttaraKanda/uttara-kanda-sarga-008.tex:37	संक्रुद्धो	सङ्क्रुद्धो
 1 class nasal	7-80-18	TeX/7-UttaraKanda/uttara-kanda-sarga-080.tex:73	देवसंनिभम्	देवसन्निभम्
 1 class nasal	7-80-18	TeX/7-UttaraKanda/uttara-kanda-sarga-080.tex:73	सुसंत्रस्ता	सुसन्त्रस्ता
+1 class nasal	7-81-1	TeX/7-UttaraKanda/uttara-kanda-sarga-081.tex:5	संन्यवर्तत	सन्न्यवर्तत
 1 class nasal	7-81-21	TeX/7-UttaraKanda/uttara-kanda-sarga-081.tex:84	संध्यामुपासितुं	सन्ध्यामुपासितुं
 1 class nasal	7-81-22	TeX/7-UttaraKanda/uttara-kanda-sarga-081.tex:90	रविरस्तंगतो	रविरस्तङ्गतो
 1 class nasal	7-81-4	TeX/7-UttaraKanda/uttara-kanda-sarga-081.tex:17	घोरसंकाशां	घोरसङ्काशां
