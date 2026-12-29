@@ -3499,7 +3499,15 @@ rule	verse	line	print	house form
 1 class nasal	7-98-1	TeX/7-UttaraKanda/uttara-kanda-sarga-098.tex:5	रामसंनिधौ	रामसन्निधौ
 1 class nasal	7-98-12	TeX/7-UttaraKanda/uttara-kanda-sarga-098.tex:48	संतापं	सन्तापं
 1 class nasal	7-98-15	TeX/7-UttaraKanda/uttara-kanda-sarga-098.tex:60	संगमो	सङ्गमो
+2 avagraha	1-1-16	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:64	सर्वदाभिगतः	सर्वदाऽभिगतः
+2 avagraha	1-1-21	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:85	भार्याथ	भार्याऽथ
+2 avagraha	1-1-28	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:112	सीताप्यनुगता	सीताऽप्यनुगता
+2 avagraha	1-1-40	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:161	तत्रागमनमेकाग्रो	तत्राऽऽगमनमेकाग्रो
+2 avagraha	1-1-52	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:208	सहमारीचस्तस्याश्रमपदं	सहमारीचस्तस्याऽऽश्रमपदं
+2 avagraha	1-1-54	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:216	विललापाकुलेन्द्रियः	विललापाऽऽकुलेन्द्रियः
 2 avagraha	1-1-6	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:25	चामन्त्र्य	चाऽऽमन्त्र्य
+2 avagraha	1-1-62	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:248	रामायावेदितं	रामायाऽऽवेदितं
+2 avagraha	1-1-74	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:296	निवेदयित्वाभिज्ञानं	निवेदयित्वाऽभिज्ञानं
 2 avagraha	1-1-80	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:320	चात्मानं	चाऽऽत्मानं
 2 avagraha	1-13-36	TeX/1-BalaKanda/bala-kanda-sarga-013.tex:146	मयापि	मयाऽपि
 2 avagraha	1-18-21	TeX/1-BalaKanda/bala-kanda-sarga-018.tex:84	तथाकरोत्	तथाऽकरोत्
@@ -3508,6 +3516,7 @@ rule	verse	line	print	house form
 2 avagraha	1-25-11	TeX/1-BalaKanda/bala-kanda-sarga-025.tex:44	साभ्यधावत	साऽभ्यधावत
 2 avagraha	1-27-3	TeX/1-BalaKanda/bala-kanda-sarga-027.tex:12	वापि	वाऽपि
 2 avagraha	1-29-22	TeX/1-BalaKanda/bala-kanda-sarga-029.tex:90	मयापि	मयाऽपि
+2 avagraha	1-3-12	TeX/1-BalaKanda/bala-kanda-sarga-003.tex:49	तथाभिषेकं	तथाऽभिषेकं
 2 avagraha	1-30-22	TeX/1-BalaKanda/bala-kanda-sarga-030.tex:88	चाशु	चाऽऽशु
 2 avagraha	1-39-15	TeX/1-BalaKanda/bala-kanda-sarga-039.tex:61	ममाज्ञया	ममाऽऽज्ञया
 2 avagraha	1-46-3	TeX/1-BalaKanda/bala-kanda-sarga-046.tex:12	साहं	साऽहं
@@ -3672,6 +3681,7 @@ rule	verse	line	print	house form
 2 avagraha	3-64-74	TeX/3-AranyaKanda/aranya-kanda-sarga-064.tex:296	चादाय	चाऽऽदाय
 2 avagraha	3-64-76	TeX/3-AranyaKanda/aranya-kanda-sarga-064.tex:306	तथाहं	तथाऽहं
 2 avagraha	3-68-26	TeX/3-AranyaKanda/aranya-kanda-sarga-068.tex:106	तथायं	तथाऽयं
+2 avagraha	3-72-17	TeX/3-AranyaKanda/aranya-kanda-sarga-072.tex:69	गत्वाद्य	गत्वाऽद्य
 2 avagraha	3-8-19	TeX/3-AranyaKanda/aranya-kanda-sarga-008.tex:76	चादाय	चाऽऽदाय
 2 avagraha	4-1-47	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-001.tex:189	सापि	साऽपि
 2 avagraha	4-11-64	TeX/4-KishkindhaKanda/kishkindha-kanda-sarga-011.tex:257	वापि	वाऽपि
@@ -3743,7 +3753,9 @@ rule	verse	line	print	house form
 2 avagraha	5-32-3	TeX/5-SundaraKanda/sundara-kanda-sarga-032.tex:12	साथ	साऽथ
 2 avagraha	5-32-6	TeX/5-SundaraKanda/sundara-kanda-sarga-032.tex:25	साथ	साऽथ
 2 avagraha	5-32-9	TeX/5-SundaraKanda/sundara-kanda-sarga-032.tex:41	मयायं	मयाऽयं
+2 avagraha	5-33-16	TeX/5-SundaraKanda/sundara-kanda-sarga-033.tex:65	चोक्ताहं	चोक्ताऽहं
 2 avagraha	5-33-27	TeX/5-SundaraKanda/sundara-kanda-sarga-033.tex:108	साहं	साऽहं
+2 avagraha	5-33-30	TeX/5-SundaraKanda/sundara-kanda-sarga-033.tex:121	रक्षसापहृता	रक्षसाऽपहृता
 2 avagraha	5-34-20	TeX/5-SundaraKanda/sundara-kanda-sarga-034.tex:80	याहमेव	याऽहमेव
 2 avagraha	5-35-43	TeX/5-SundaraKanda/sundara-kanda-sarga-035.tex:172	मयापि	मयाऽपि
 2 avagraha	5-36-29	TeX/5-SundaraKanda/sundara-kanda-sarga-036.tex:120	नासीद्	नाऽऽसीद्
@@ -3785,8 +3797,12 @@ rule	verse	line	print	house form
 2 avagraha	6-118-18	TeX/6-YuddhaKanda/yuddha-kanda-sarga-118.tex:72	मनसापि	मनसाऽपि
 2 avagraha	6-12-22	TeX/6-YuddhaKanda/yuddha-kanda-sarga-012.tex:89	तथापि	तथाऽपि
 2 avagraha	6-120-21	TeX/6-YuddhaKanda/yuddha-kanda-sarga-120.tex:85	चात्मानं	चाऽऽत्मानं
+2 avagraha	6-126-20	TeX/6-YuddhaKanda/yuddha-kanda-sarga-126.tex:80	राघवेणाजौ	राघवेणाऽऽजौ
+2 avagraha	6-126-25	TeX/6-YuddhaKanda/yuddha-kanda-sarga-126.tex:101	प्रविवेशाश्रमं	प्रविवेशाऽऽश्रमं
 2 avagraha	6-126-27	TeX/6-YuddhaKanda/yuddha-kanda-sarga-126.tex:108	जगामाशु	जगामाऽऽशु
+2 avagraha	6-126-47	TeX/6-YuddhaKanda/yuddha-kanda-sarga-126.tex:190	पीत्वामृतमिवातुरः	पीत्वाऽमृतमिवाऽऽतुरः
 2 avagraha	6-126-6	TeX/6-YuddhaKanda/yuddha-kanda-sarga-126.tex:25	त्वयायोध्यां	त्वयाऽयोध्यां
+2 avagraha	6-126-8	TeX/6-YuddhaKanda/yuddha-kanda-sarga-126.tex:33	यथासि	यथाऽसि
 2 avagraha	6-128-98	TeX/6-YuddhaKanda/yuddha-kanda-sarga-128.tex:399	चासीद्	चाऽऽसीद्
 2 avagraha	6-14-16	TeX/6-YuddhaKanda/yuddha-kanda-sarga-014.tex:94	वापि	वाऽपि
 2 avagraha	6-17-42	TeX/6-YuddhaKanda/yuddha-kanda-sarga-017.tex:169	वापि	वाऽपि
@@ -3865,6 +3881,7 @@ rule	verse	line	print	house form
 2 avagraha	7-11-36	TeX/7-UttaraKanda/uttara-kanda-sarga-011.tex:145	मयात्र	मयाऽत्र
 2 avagraha	7-11-45	TeX/7-UttaraKanda/uttara-kanda-sarga-011.tex:180	यथानेन	यथाऽनेन
 2 avagraha	7-15-30	TeX/7-UttaraKanda/uttara-kanda-sarga-015.tex:121	तदान्योन्यं	तदाऽन्योन्यं
+2 avagraha	7-16-26	TeX/7-UttaraKanda/uttara-kanda-sarga-016.tex:105	तदाश्लिष्टा	तदाऽऽश्लिष्टा
 2 avagraha	7-17-25	TeX/7-UttaraKanda/uttara-kanda-sarga-017.tex:101	साब्रवीत्	साऽब्रवीत्
 2 avagraha	7-18-27	TeX/7-UttaraKanda/uttara-kanda-sarga-018.tex:107	यथान्ये	यथाऽन्ये
 2 avagraha	7-2-28	TeX/7-UttaraKanda/uttara-kanda-sarga-002.tex:113	सापि	साऽपि
@@ -3916,9 +3933,14 @@ rule	verse	line	print	house form
 2 avagraha	7-96-9	TeX/7-UttaraKanda/uttara-kanda-sarga-096.tex:36	योगनिष्ठास्तथापरे	योगनिष्ठास्तथाऽपरे
 2 avagraha	7-97-14	TeX/7-UttaraKanda/uttara-kanda-sarga-097.tex:57	मनसापि	मनसाऽपि
 2 avagraha	7-97-14	TeX/7-UttaraKanda/uttara-kanda-sarga-097.tex:57	यथाहं	यथाऽहं
+3 written apart	1-1-18	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:72	सोमवत्प्रियदर्शनः	सोमवत् प्रियदर्शनः
 3 written apart	1-1-51	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:205	तद्वाक्यं	तद् वाक्यं
+3 written apart	1-1-57	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:229	सोऽभ्यगच्छन्महातेजाः	सोऽभ्यगच्छन् महातेजाः
 3 written apart	1-1-59	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:237	तत्सर्वं	तत् सर्वं
+3 written apart	1-1-59	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:237	शंसद्रामो	शंसद् रामो
+3 written apart	1-1-6	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:24	चैतत्त्रिलोकज्ञो	चैतत् त्रिलोकज्ञो
 3 written apart	1-1-60	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:241	तत्सर्वं	तत् सर्वं
+3 written apart	1-1-77	TeX/1-BalaKanda/bala-kanda-sarga-001.tex:309	पुनरायान्महाकपिः	पुनरायान् महाकपिः
 3 written apart	1-12-10	TeX/1-BalaKanda/bala-kanda-sarga-012.tex:41	तद्वाक्यं	तद् वाक्यं
 3 written apart	1-25-5	TeX/1-BalaKanda/bala-kanda-sarga-025.tex:21	महत्तपः	महत् तपः
 3 written apart	1-26-3	TeX/1-BalaKanda/bala-kanda-sarga-026.tex:13	तद्वचः	तद् वचः
@@ -4020,6 +4042,7 @@ rule	verse	line	print	house form
 3 written apart	5-47-37	TeX/5-SundaraKanda/sundara-kanda-sarga-047.tex:221	रक्षोऽधिपतेर्महद्भयम्	रक्षोऽधिपतेर्महद् भयम्
 3 written apart	5-48-13	TeX/5-SundaraKanda/sundara-kanda-sarga-048.tex:70	यत्त्वां	यत् त्वां
 3 written apart	5-50-3	TeX/5-SundaraKanda/sundara-kanda-sarga-050.tex:13	स्यात्किंस्विद्	स्यात् किंस्विद्
+3 written apart	5-51-15	TeX/5-SundaraKanda/sundara-kanda-sarga-051.tex:60	हनुमान्नाम	हनुमान् नाम
 3 written apart	5-52-17	TeX/5-SundaraKanda/sundara-kanda-sarga-052.tex:82	कश्चित्तव	कश्चित् तव
 3 written apart	5-58-133	TeX/5-SundaraKanda/sundara-kanda-sarga-058.tex:533	तत्सर्वं	तत् सर्वं
 3 written apart	5-58-6	TeX/5-SundaraKanda/sundara-kanda-sarga-058.tex:25	यत्तत्र	यत् तत्र
@@ -4029,6 +4052,7 @@ rule	verse	line	print	house form
 3 written apart	5-67-37	TeX/5-SundaraKanda/sundara-kanda-sarga-067.tex:148	यावत्ते	यावत् ते
 3 written apart	5-67-38	TeX/5-SundaraKanda/sundara-kanda-sarga-067.tex:153	यत्ते	यत् ते
 3 written apart	5-8-7	TeX/5-SundaraKanda/sundara-kanda-sarga-008.tex:40	यत्कुण्डलशोभितानना	यत् कुण्डलशोभितानना
+3 written apart	6-10-27	TeX/6-YuddhaKanda/yuddha-kanda-sarga-010.tex:111	तद्वाक्यमुपस्थितज्वरः	तद् वाक्यमुपस्थितज्वरः
 3 written apart	6-103-15	TeX/6-YuddhaKanda/yuddha-kanda-sarga-103.tex:61	महत्कर्म	महत् कर्म
 3 written apart	6-107-2	TeX/6-YuddhaKanda/yuddha-kanda-sarga-107.tex:8	महद्बलम्	महद् बलम्
 3 written apart	6-113-19	TeX/6-YuddhaKanda/yuddha-kanda-sarga-113.tex:77	यत्प्रियाख्याने	यत् प्रियाख्याने
