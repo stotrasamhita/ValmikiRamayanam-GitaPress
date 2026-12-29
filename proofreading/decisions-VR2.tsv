@@ -1,5 +1,5 @@
 verse	line	print	set	decision
-1-21-15	TeX/1-BalaKanda/bala-kanda-sarga-021.tex:61	सूतेऽस्त्राणि शस्त्राणि	सुवातेऽस्त्रशस्त्राणि	fix
+1-21-15	TeX/1-BalaKanda/bala-kanda-sarga-021.tex:61	सूतेऽस्त्राणि शस्त्राणि	सूतेऽस्त्राणि शस्त्राणि	keep the print
 1-28-6	TeX/1-BalaKanda/bala-kanda-sarga-028.tex:24	महानाभौदुन्दु	महानाभौ दुन्दु	spacing
 1-34 colophon	TeX/1-BalaKanda/bala-kanda-sarga-034.tex:95	चतुस्त्रिंशःसर्गः	चतुस्त्रिंशः सर्गः	spacing
 1-40-4	TeX/1-BalaKanda/bala-kanda-sarga-040.tex:16	सतानतः	सनातनः	fix
@@ -26,7 +26,7 @@ verse	line	print	set	decision
 3-16-19	TeX/3-AranyaKanda/aranya-kanda-sarga-016.tex:76	आग्राह्यवीर्यः	अग्राह्यवीर्यः	fix
 3-39 heading	TeX/3-AranyaKanda/aranya-kanda-sarga-039.tex:1	एकोनचत्वरिंशः	एकोनचत्वारिंशः	fix
 3-39 colophon	TeX/3-AranyaKanda/aranya-kanda-sarga-039.tex:106	एकोनचत्वारिंशःसर्गः	एकोनचत्वारिंशः सर्गः	spacing
-3-41-12	TeX/3-AranyaKanda/aranya-kanda-sarga-041.tex:48	भुज्यन्ते	भज्यन्ते	fix
+3-41-12	TeX/3-AranyaKanda/aranya-kanda-sarga-041.tex:48	भुज्यन्ते	भुज्यन्ते	keep the print
 3-55-1	TeX/3-AranyaKanda/aranya-kanda-sarga-055.tex:5	कृत्कृत्यममन्यत	कृतकृत्यममन्यत	fix
 3-59 heading	TeX/3-AranyaKanda/aranya-kanda-sarga-059.tex:1	एकोनषष्ठितमः	एकोनषष्टितमः	fix
 3-70-12	TeX/3-AranyaKanda/aranya-kanda-sarga-070.tex:49	काकुस्त्थं	काकुत्स्थं	fix
@@ -55,11 +55,13 @@ verse	line	print	set	decision
 6-60-97	TeX/6-YuddhaKanda/yuddha-kanda-sarga-060.tex:409	दशश्च	दिशश्च	fix
 6-71 heading	TeX/6-YuddhaKanda/yuddha-kanda-sarga-071.tex:1	एकसप्ततिम सर्गः	एकसप्ततितमः सर्गः	fix
 6-78-21	TeX/6-YuddhaKanda/yuddha-kanda-sarga-078.tex:87	रजनिचराःपरि	रजनिचराः परि	spacing
-6-82-25	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:101	जुहवेन्द्रजित्	जुहुवेन्द्रजित्	fix
+6-82-25	TeX/6-YuddhaKanda/yuddha-kanda-sarga-082.tex:101	जुहवेन्द्रजित्	जुहवेन्द्रजित्	keep the print
 6-89-26	TeX/6-YuddhaKanda/yuddha-kanda-sarga-089.tex:105	दुरासादः	दुरासदः	fix
 6-92-19	TeX/6-YuddhaKanda/yuddha-kanda-sarga-092.tex:77	व्यक्तमिवज्वलन्	व्यक्तमिव ज्वलन्	spacing
 6-92-61	TeX/6-YuddhaKanda/yuddha-kanda-sarga-092.tex:245	बिना ग्रह	विना ग्रह	fix
 6-120 colophon	TeX/6-YuddhaKanda/yuddha-kanda-sarga-120.tex:101	श्रीमद्रामायणेवाल्मीकीये	श्रीमद्रामायणे वाल्मीकीये	spacing
-7-1-41	TeX/7-UttaraKanda/uttara-kanda-sarga-001.tex:168	पाप्रच्छतश्चास्य	पृच्छतश्चास्य	fix
+7-1-41	TeX/7-UttaraKanda/uttara-kanda-sarga-001.tex:167	वरांश्च लब्धाः	वराश्च लब्धाः	fix
+7-1-41	TeX/7-UttaraKanda/uttara-kanda-sarga-001.tex:168	तत् पाप्रच्छतश्चास्य	पाप्रच्छतश्चास्य	fix
+7-4-12	TeX/7-UttaraKanda/uttara-kanda-sarga-004.tex:49	भुक्षिताभुक्षितैः	भुङ्क्षिताभुङ्क्षितैः	fix
 7-6-48	TeX/7-UttaraKanda/uttara-kanda-sarga-006.tex:193	खरैर्गोभिरथोष्ट्रश्च	खरैर्गोभिरथोष्ट्रैश्च	fix
 7-11-25	TeX/7-UttaraKanda/uttara-kanda-sarga-011.tex:101	प्रीतिधर्मश्चैवानुपालितः	प्रीतिर्धर्मश्चैवानुपालितः	fix

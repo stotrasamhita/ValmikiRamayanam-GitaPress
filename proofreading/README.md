@@ -26,7 +26,35 @@ used the metre of every line, the proofreader's own word and metre checks agains
 texts agree but Tokunaga's critical text differs, the half verses VR1 left out, and the sarga headings and colophons.
 The lines the checks flagged were read, not every verse: a misprint that makes another real word can remain.
 
-- `decisions-VR2.tsv`: the 64 corrections Karthik approved: 41 misprints in verses, 9 in headings and colophons, 14
-  of spacing only. The misprints were looked at on the page and are printed that way.
-- Looked at and left as printed: 1-28-7 सार्चिमाली (or सार्चिर्माली), 7-2-26 श्रम्यमाणेन्द्रियस्य (भ्राम्यमाण-),
-  7-4-12 भुक्षिताभुक्षितैः (भुङ्क्षित-), 7-7-50 महाभ्रः (महाभ्राः), 7-95-17 निश्चयम् (a syllable short; निश्चयं वै).
+- `decisions-VR2.tsv`: the corrections Karthik approved: 40 misprints in verses, 9 in headings and colophons, 14 of
+  spacing only; and three readings first corrected, then put back (next section). The misprints were looked at on the
+  page and are printed that way.
+
+## The commentaries (2026-12-29)
+
+Gita Press mostly follows the text of the Tilaka. A reading that differs from the critical text, or from the southern
+text of Govindarāja, is therefore not a misprint if the Tilaka has it. The doubtful readings of VR2 were read in the
+edition with three commentaries (Tilaka, Śiromaṇi, Bhūṣaṇa; scans `srv-1-bk` to `srv-7-uk` at archive.org), whose
+footnotes give the readings of Govindarāja (गो.) and the Śiromaṇi (रा.), and set against Gita Press's own English.
+The rule: **a word is a misprint only if none of the commentaries' texts has it, or if Gita Press's own translation
+renders a different word.**
+
+- Put back as printed:
+  - 1-21-15 सूतेऽस्त्राणि शस्त्राणि. Tilaka: ते सूते सुवाते इत्यर्थः. सुवाते is the reading of the other two.
+  - 3-41-12 भुज्यन्ते. Tilaka: भुज्यन्ते स्वसमतया स्थाप्यन्ते; Śiromaṇi: भुज्यन्ते दुःखानीति शेषः (English: "reap
+    suffering"). भज्यन्ते is Govindarāja's.
+  - 6-82-25 जुहवेन्द्रजित्. All three gloss it: जुहव जुहाव.
+- Corrected differently:
+  - 7-1-41 पाप्रच्छतश्चास्य (Tilaka), without तत्. Govindarāja has तत्पृच्छतश्चास्य; the print joined the two, a syllable
+    too many. English: "exceedingly inquisitive". Also वराश्च लब्धाः for the print's वरांश्च लब्धाः.
+  - 7-4-12 भुङ्क्षिताभुङ्क्षितैः. Tilaka: बुभुक्षिताबुभुक्षितैरित्यस्य स्थाने … आर्षमभ्यासलोपानुस्वाराभ्याम्.
+- Correction kept: 1-77-14 सहिता (Govindarāja, Śiromaṇi; Tilaka मुदिता), 6-4-120 प्रवल्गन्तम् (Govindarāja; Tilaka
+  प्रलपन्तम्; English "dancing"), 6-36-6 परुषाण्युक्तः (before पर-; उक्तो goes with the Tilaka's मम).
+- Left as printed: 1-28-7 सार्चिमाली (Tilaka: सार्चिमाल्यादयः), 7-2-26 श्रम्यमाण- (Govindarāja; Tilaka श्राम्यमाण-),
+  7-7-50 महाभ्रः (Tilaka, Śiromaṇi), 7-95-17 निश्चयम् (Tilaka; a syllable short there too; Govindarāja निश्चयं वै).
+
+The other verse corrections of VR1 and VR2 (133) were then read against the same edition. `proposed-VR3.tsv` lists the
+19 where the print has a reading the commentaries' texts also have, so the correction should be undone. **Proposed only,
+not applied to `TeX/`: Karthik has yet to decide.** Also for him: 7-21-17 रुक्षांश्च (that edition prints it so too; the usual
+spelling is रूक्ष). 7-23-52 वृथा stays: the Tilaka text has यथा, but Gita Press translates "in vain". Not seen in that
+edition, but plain slips: 2-18-14 मातृणां, 4-67-22 प्वलमानः.
