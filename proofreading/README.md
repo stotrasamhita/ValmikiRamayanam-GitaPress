@@ -77,7 +77,10 @@ The text as Gita Press prints it, with only the misprints corrected, is `kandas-
 conventions were applied on top of it, by rule, on Karthik's decision. `house-VR5.tsv` has one row for each change:
 
 - class nasal inside a word, 3,500 (लङ्का, सङ्ख्ये, किञ्चित्, सन्न्यस्य); संज्ञा keeps its anusvāra;
-- avagraha, 436 (वाऽपि, चाऽऽत्मानं): elisions after common short words and in words the gold texts know. Others remain;
+- avagraha, 2,118 words (वाऽपि, चाऽऽत्मानं, जगामाऽऽश्रमं): 436 by rule on 2026-12-29, the other 1,682 on 2026-12-30 from a list of every
+  word whose long ā could hide a second word, each read as a word and, where unclear, in its verse. ā+a is ाऽ; a+ā and ā+ā are ाऽऽ;
+  a+a (चापि, तत्राहम्) and compounds (यथागतम्, सिद्धाश्रमः) are left unmarked;
+- visarga, 3: सर्गः॥ for सर्ग॥ in the closing lines of 5.15, 6.49 and 6.109;
 - consonant-final words written apart, 176 (तद् वाक्यं);
 - -न् before श, 31: -ञ्श- became -न् श-; -ञ्छ- stays;
 - rare spellings, 8: मूर्च्छित, शूर्पणखा, कोसल, गर्धिन्.
@@ -85,3 +88,8 @@ conventions were applied on top of it, by rule, on Karthik's decision. `house-VR
 Kept as printed: निःस्वन, निःश्वस्य, दुःसह; बद्ध्य/युद्ध्य; हनुमान्/हनूमान्; कैकयी/कैकेयी. Not changed, after reading: तदागच्छ (तद् आगच्छ),
 सायं "evening", तदाश्रमे, तत्तोयविक्लेदं. `proof.py style` still lists about 210 places; they are its wrong suggestions
 (निर् यान्तं, मुनेऽस्तु), so never run it here with `--apply all`. A comparison that ignores these spellings finds the two texts identical.
+
+**Avagraha left unmarked, for Karthik to decide** (the split is open, or it may be one word): 1.26 and 1.59 (तदाश्रमपदं, तदाज्ञया), 2.3 and 2.5 सहासीनाः,
+2.14 तथानन्दं, 2.32 तदाशिषः, 2.36 माहिते, 2.74 कौसल्यायात्मसम्भवम्, 2.82 कोट्यापरान्ताः, 2.116 चायुक्तं, 2.118 तदानम्य, 4.65 तदासीन्मे, 5.7 जात्यानुरूपाः,
+5.27 तदाख्यातुं, 5.38 तवाविशम्, 5.57 मुदिता वानराभवन्, 6.67 तदापतन्तं (twice), 6.111 तदागतम्, 7.34 पर्वतेन्द्रापि, 7.56 तदाविशत्,
+7.76 and 7.78 तदाभरणमुत्तमम्. Three look wrongly joined: 2.12 तदासुखम् (तदा सुखम्), 4.25 गच्छसम्भ्रमात् (गच्छ सम्भ्रमात्), 5.43 मनसादर्शयन् (मनसा दर्शयन्).
